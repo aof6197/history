@@ -193,20 +193,21 @@
   }
   function drawArchive() {
     const items = archiveItems();
-    const kinds = [["all", "Everything"], ["audio", "Audio"], ["photo", "Photos"], ["document", "Documents"], ["story", "Stories"]];
+    const kinds = [["all", "Everything"], ["audio", "Audio"], ["photo", "Photos"], ["document", "Documents"], ["story", "Stories"], ["resource", "Research leads"]];
     const shown = items.filter(i => archFilter === "all" || i.type === archFilter)
-      .sort((a, b) => ((P[a.pid]?.birthYear) || 9999) - ((P[b.pid]?.birthYear) || 9999));
+      .sort((a, b) => ((a.type === "resource") - (b.type === "resource")) || (((P[a.pid]?.birthYear) || 9999) - ((P[b.pid]?.birthYear) || 9999)));
     const el = d3.select("#archive");
     el.html(`<h2>Family Archive</h2>
       <p class="intro">Every photo, document and family story on this site in one place. Click a person's name to see the item in the context of their life. Family stories are shared in the family's own words. Where they differ from the records, the person's “Their times” tab explains.</p>
       <div class="filters">${kinds.map(([k, l]) => `<button data-k="${k}" aria-pressed="${k === archFilter}">${l} (${k === "all" ? items.length : items.filter(i => i.type === k).length})</button>`).join("")}</div>
       <div class="arch-grid">${shown.map((it, n) => `<div class="arch-item">
         ${it.type === "photo" && it.file ? `<img src="${esc(safeUrl(it.file))}" alt="${esc(it.title)}" loading="lazy" data-n="${n}">` : ""}
-        <span class="kind">${esc(it.type)}${it.duration ? " · " + mins(it.duration) : ""}${it.date ? " · " + esc(it.date) : ""}</span><h4>${esc(it.title)}</h4>
+        <span class="kind">${esc(it.type === "resource" ? "research lead" : it.type)}${it.duration ? " · " + mins(it.duration) : ""}${it.date ? " · " + esc(it.date) : ""}</span><h4>${esc(it.title)}</h4>
         ${it.type === "audio" && it.file ? `<audio controls preload="none" src="${esc(safeUrl(it.file))}"></audio>` : ""}
         ${it.caption ? `<p>${esc(it.caption)}</p>` : it.text ? `<p>${esc(short(it.text, 180))}</p>` : ""}
         ${it.type === "audio" && it.credit ? `<p class="credit">${esc(it.credit)}</p>` : ""}
         ${it.pid && P[it.pid] ? `<div class="who">About: <button class="plink" data-id="${esc(it.pid)}" data-open="stories">${esc(P[it.pid].name)}</button></div>` : ""}
+        ${it.type === "resource" && it.url ? `<a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">Open (${esc(it.publisher || "link")})</a>` : ""}
         ${it.file && !["photo", "audio"].includes(it.type) ? `<a href="${esc(safeUrl(it.file))}" target="_blank" rel="noopener">Open ${esc(it.file.split(".").pop().toUpperCase())}</a>` : ""}
       </div>`).join("")}</div>`);
     el.selectAll(".filters button").on("click", function () { archFilter = this.dataset.k; drawArchive(); });
@@ -234,7 +235,7 @@
     const stories = p.stories || [];
     const gedSources = dedupeSources(p);
     const nTimes = (ctx.documented || []).length + topics.length;
-    const tabs = [["life", "Life"], ["times", "Their times", nTimes], ["stories", "Stories", stories.length], ["sources", "Sources", gedSources.length]];
+    const tabs = [["life", "Life"], ["times", "Their times", nTimes], ["stories", "Stories", stories.length], ["sources", "Sources", gedSources.length + (data.archive || []).filter(l => l.type === "resource" && l.person === focus).length]];
     if (!tabs.find(t => t[0] === tab)) tab = "life";
     el.html(`<h2 class="p-name">${esc(p.name)}</h2><p class="p-dates">${esc(years(p))}${p.occupation ? " · " + esc(p.occupation) : ""}</p>
       <div class="tabs" role="tablist">${tabs.map(([k, l, n]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}">${l}${n ? `<span class="count">${n}</span>` : ""}</button>`).join("")}</div>
@@ -333,10 +334,12 @@
   }
 
   function sourcesHtml(ged, ctx, topics) {
+    const leads = (data.archive || []).filter(l => l.type === "resource" && l.person === focus);
     const research = new Map();
     [...(ctx.documented || []).flatMap(d => d.sources || []), ...topics.flatMap(t => t.sources || [])].forEach(s => research.set(s.url || s.title, s));
     return `<h3>Genealogical records (from the Ancestry tree)</h3>${ged.length ? `<ul class="src">${ged.map(s => `<li>${esc(s.title || "Source")}${s.page ? `<br><span class="muted">${esc(s.page)}</span>` : ""}</li>`).join("")}</ul>` : `<p class="muted">None attached yet.</p>`}
-      <h3>Historical research</h3>${research.size ? srcList([...research.values()]) : `<p class="muted">None yet.</p>`}`;
+      <h3>Historical research</h3>${research.size ? srcList([...research.values()]) : `<p class="muted">None yet.</p>`}
+      ${leads.length ? `<h3>Research leads</h3>${leads.map(l => `<div class="card"><h4>${esc(l.title)}</h4><p>${esc(l.caption)}</p><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">Open (${esc(l.publisher)})</a></div>`).join("")}` : ""}`;
   }
 
   function bindLinks() { d3.selectAll("#panel .plink").on("click", function () { setFocus(this.dataset.id); }); }

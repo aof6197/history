@@ -590,6 +590,79 @@
      "url": "https://apps.legislature.ky.gov/LegislativeMoments/Moments18RS/web/legislative%20moment%2036.pdf"
     }
    ]
+  },
+  "frisbie-name": {
+   "title": "Where the Frisbie name comes from",
+   "years": [
+    1239,
+    1650
+   ],
+   "place": "Leicestershire, England",
+   "text": "According to the Frisbie-Frisbee Family Association, the surname is English and comes from one of the two Leicestershire hamlets called Frisby. The earliest record it cites is a vicar 'de Frysby' at Welham in 1239. The association was founded in 1950, after a visit from Edward Selah Frisbee, who was compiling the 1926 Frisbee-Frisbie Genealogy, inspired Olin Eli Frisbee to start gathering family records. Nora G. Frisbie's three-volume Edward of Branford and His Descendants (1984–88) is now the standard reference on Edward's line.",
+   "sources": [
+    {
+     "title": "Frisbie-Frisbee History",
+     "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+     "url": "https://fffaa.org/frisbie-frisbee-history/"
+    },
+    {
+     "title": "Frisbie-Frisbee Family Association of America",
+     "publisher": "FFFAA",
+     "url": "https://fffaa.org/"
+    },
+    {
+     "title": "Genealogy Resources",
+     "publisher": "FFFAA",
+     "url": "https://fffaa.org/genealogy-resources/"
+    }
+   ]
+  },
+  "branford-frisbie-houses": {
+   "title": "Frisbie houses still standing in Branford",
+   "years": [
+    1730,
+    1790
+   ],
+   "place": "Branford, Connecticut",
+   "text": "Two Frisbie houses are on the National Register of Historic Places. The Edward Frisbie / Captain Joseph Frisbie Homestead at 240 Stony Creek Road was listed in 1985 (the FFFAA dates it to 1769, while the nomination form says about 1790). The Hearthstone House at 699 East Main Street was built around 1730 by Edward's grandson Joseph and listed in 1988.",
+   "sources": [
+    {
+     "title": "Frisbie-Frisbee History",
+     "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+     "url": "https://fffaa.org/frisbie-frisbee-history/"
+    },
+    {
+     "title": "National Register nomination: Edward Frisbie Homestead (copy under Edward's Stories)",
+     "publisher": "U.S. Department of the Interior",
+     "url": "media/edward/edward-frisbie-homestead-national-register-nomination.pdf"
+    }
+   ]
+  },
+  "hill-burton": {
+   "title": "The Hill-Burton Act and the small-town hospital, 1946",
+   "years": [
+    1946,
+    1975
+   ],
+   "place": "United States, especially the rural South",
+   "text": "The Hospital Survey and Construction Act of 1946, known by its Senate sponsors as Hill-Burton, gave federal grants to build community hospitals where there weren't enough beds, and for the first time many rural areas got local hospital care. To win Southern votes, the law allowed 'separate but equal' facilities, so many Hill-Burton hospitals segregated Black and white patients. A federal court struck that clause down in 1963 (Simkins v. Moses H. Cone Memorial Hospital), but segregation in Southern hospitals continued for years afterward.",
+   "sources": [
+    {
+     "title": "Hill-Burton Act",
+     "publisher": "Harvard Medical School, Perspectives of Change",
+     "url": "https://perspectivesofchange.hms.harvard.edu/node/23"
+    },
+    {
+     "title": "Hill-Burton Act",
+     "publisher": "Encyclopedia of Alabama",
+     "url": "https://encyclopediaofalabama.org/article/hill-burton-act/"
+    },
+    {
+     "title": "Hill-Burton Act (1946)",
+     "publisher": "Encyclopedia.com (Major Acts of Congress)",
+     "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/hill-burton-act-1946"
+    }
+   ]
   }
  },
  "eras": [
@@ -666,6 +739,12 @@
    "topic": "flood-1935"
   },
   {
+   "label": "Hill-Burton hospital building",
+   "start": 1946,
+   "end": 1963,
+   "topic": "hill-burton"
+  },
+  {
    "label": "School desegregation in Kentucky",
    "start": 1954,
    "end": 1963,
@@ -737,19 +816,75 @@
      ]
     },
     {
-     "title": "Research note: birthplace",
-     "text": "The tree gives his birthplace as Branford in 1620, but Branford was not settled until 1644. The research above points to England, possibly London's Clerkenwell parish, which is worth correcting on Ancestry.",
+     "title": "Marriage and eleven children",
+     "text": "The Frisbie-Frisbee Family Association's history says Edward married Hannah Culpepper in New Haven around 1649, and lists eleven children: John, Edward, Samuel, Benoni, Abigail, Jonathan, Josiah, Caleb, Hannah, and the twins Silence and Ebenezer. Ebenezer is the family's ancestor in this tree. 'Culpepper' later turns up as a family middle name: Ichabod Culpepper Frisbie, five generations on.",
      "sources": [
       {
-       "title": "Research pages 866–869 from a published Frisbie family genealogy, on Richard Frisby of Virginia and Clerkenwell",
-       "publisher": "Frisbie family papers (not published online)",
-       "url": ""
+       "title": "Frisbie-Frisbee History",
+       "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+       "url": "https://fffaa.org/frisbie-frisbee-history/"
+      }
+     ]
+    },
+    {
+     "title": "The FFFAA's account of his early life",
+     "text": "The association calls Edward the verifiable founder of the American Frisbie family and says his parentage is uncertain. He was probably orphaned around age 14 and may have been bound out as a servant or apprentice. It gives 7 July 1644 as the date he joined the Wethersfield group that settled Totoket (Branford), and it repeats the tradition that Puritans like him had been driven out of Virginia. That tradition is part of the unproven theory described above.",
+     "sources": [
+      {
+       "title": "Frisbie-Frisbee History",
+       "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+       "url": "https://fffaa.org/frisbie-frisbee-history/"
+      }
+     ]
+    },
+    {
+     "title": "His probable father, Richard Frisbie of Clerkenwell",
+     "text": "The association's account of Richard: he married Margaret Emerson in London on 30 November 1618, and their daughter Mary was born in 1619. They reached Jamestown on the ship Jonathan on 27 May 1620 as indentured servants of the Virginia Company. A 1624 muster lists Richard, age 34, as a servant at Elizabeth City, and the family was back in London by 1625. It suggests they emigrated again in 1634 on the Abigail to Boston, and likely died on the voyage or soon after. The source is Nora G. Frisbie's Edward of Branford and His Descendants, vol. I, pp. 862–870.",
+     "sources": [
+      {
+       "title": "Frisbie-Frisbee History",
+       "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+       "url": "https://fffaa.org/frisbie-frisbee-history/"
+      },
+      {
+       "title": "Nora G. Frisbie, Edward of Branford and His Descendants, vol. I (1984), pp. 862–880",
+       "publisher": "FFFAA (order form on its Genealogy Resources page)",
+       "url": "https://fffaa.org/genealogy-resources/"
+      }
+     ]
+    },
+    {
+     "title": "What the '#1' after his name means",
+     "text": "Family genealogies number Edward's descendants, with Edward himself as #1. The FFFAA's multi-volume Edward of Branford and His Descendants uses this system, which is where the '#1' in his name on Ancestry comes from.",
+     "sources": [
+      {
+       "title": "FFFAA Bulletin archive and index, 1950–2023",
+       "publisher": "FFFAA",
+       "url": "https://fffaa.org/newsletter/"
+      },
+      {
+       "title": "Genealogy Resources",
+       "publisher": "FFFAA",
+       "url": "https://fffaa.org/genealogy-resources/"
+      }
+     ]
+    },
+    {
+     "title": "Research note: birthplace",
+     "text": "The tree gives his birthplace as Branford in 1620, but Branford was not settled until 1644. Both the family's research and the FFFAA point to England, possibly London's Clerkenwell parish, by way of Virginia or Boston. That is worth correcting on Ancestry.",
+     "sources": [
+      {
+       "title": "Frisbie-Frisbee History",
+       "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+       "url": "https://fffaa.org/frisbie-frisbee-history/"
       }
      ]
     }
    ],
    "topics": [
+    "frisbie-name",
     "branford-founding",
+    "branford-frisbie-houses",
     "newark-exodus",
     "king-philips-war"
    ]
@@ -760,7 +895,8 @@
    "topics": [
     "king-philips-war",
     "collegiate-school",
-    "west-indies-trade"
+    "west-indies-trade",
+    "branford-frisbie-houses"
    ]
   },
   "I282643411887": {
@@ -785,7 +921,8 @@
    "topics": [
     "collegiate-school",
     "west-indies-trade",
-    "seven-years-war"
+    "seven-years-war",
+    "branford-frisbie-houses"
    ]
   },
   "I282545633304": {
@@ -816,7 +953,8 @@
    ],
    "topics": [
     "west-indies-trade",
-    "seven-years-war"
+    "seven-years-war",
+    "branford-frisbie-houses"
    ]
   },
   "I282620961239": {
@@ -861,6 +999,28 @@
        "title": "Exodus from Branford of its early settlers",
        "publisher": "James Blackstone Memorial Library",
        "url": "https://blackstonelibrary.org/wp-content/uploads/2026/08/Exodus-from-Branford-of-its-early-settlers-alphabetical.pdf"
+      }
+     ]
+    },
+    {
+     "title": "A Culpepper name",
+     "text": "His middle name echoes Hannah Culpepper, who married the family's founder Edward Frisbie around 1649, according to the FFFAA.",
+     "sources": [
+      {
+       "title": "Frisbie-Frisbee History",
+       "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+       "url": "https://fffaa.org/frisbie-frisbee-history/"
+      }
+     ]
+    },
+    {
+     "title": "Research lead: Revolutionary War service",
+     "text": "Nora G. Frisbie's The Frisbie Family in the Revolutionary War (1975), a free PDF from the FFFAA with service records, pension applications and a war journal, is the place to check his 1779 militia service and his 1832 pension.",
+     "sources": [
+      {
+       "title": "Genealogy Resources",
+       "publisher": "FFFAA",
+       "url": "https://fffaa.org/genealogy-resources/"
       }
      ]
     }
@@ -1056,6 +1216,28 @@
        "url": "https://www.willacather.org/potter-family"
       }
      ]
+    },
+    {
+     "title": "In the family association's bulletins",
+     "text": "The FFFAA Bulletin covered Ichabod and Red Cloud repeatedly: his diaries being microfilmed (April 1968), 'a pioneer of Iowa and Nebraska' (April 1972), the Amboy Milling & Elevator Co. (January 1974), and Ichabod Frisbie of Red Cloud (July 1979). The association held reunions in Red Cloud in 1977 and 1984 and in the early 1980s considered making the town its headquarters. A 2021 issue thanks Josephine Frisbie of Red Cloud, in connection with the Amboy Mill and Ichabod.",
+     "sources": [
+      {
+       "title": "FFFAA Bulletin archive and index, 1950–2023",
+       "publisher": "FFFAA",
+       "url": "https://fffaa.org/newsletter/"
+      }
+     ]
+    },
+    {
+     "title": "His Civil War diary, as Jim remembered it",
+     "text": "Jim described Isaac Ichabod's small, delicately written wartime diary, now at Emory University. It follows the regiment down the Mississippi from Iowa to New Orleans and records a time when he was left in charge of a hospital for the wounded. He numbered his letters home ('letter number 36 to wife'). He wrote that a Black Union soldier had been disciplined unfairly, and on the day the war's end was celebrated he attended six sermons. After the war, Jim says, he lived near Council Bluffs, built a mill on a river further north that washed out, and then moved to southern Nebraska. These details come from Jim's memory and should be checked against the diary itself.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Isaac Ichabod's Stories)",
+       "url": "media/audio/10-call-with-jim-great-grandfather-ichabod.m4a"
+      }
+     ]
     }
    ],
    "topics": [
@@ -1144,7 +1326,24 @@
   },
   "I282545133457": {
    "summary": "Luella 'Lula' Wilson was born in 1877 in Walworth County, Wisconsin, to a family of Yankee migrants. Her daughter Pauline was born in Omaha in 1906, when the city's meatpacking boom was at its height. Lula died in Stanford, Kentucky, in 1957, where Pauline and her family lived.",
-   "documented": [],
+   "documented": [
+    {
+     "title": "'Nana' in Stanford (from the family calls)",
+     "text": "In later years Lula, known to the grandchildren as Nana, lived in an apartment in Stanford near her daughter Pauline's family, where Jim recalls she made and sold aprons. She died at the Frisbie house. Dr. Samuel Matheny, who knew her as Mrs. Clarkson, remembered her telling children about growing up in a sod house on the Nebraska prairie and about a girlhood friendship with Willa Cather; that memory later drew him to visit Red Cloud. The Cather friendship is a family recollection that has not been checked against records.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, January 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Jim's Stories)",
+       "url": "media/audio/02-call-with-jim-frisbie.m4a"
+      },
+      {
+       "title": "Recorded family-history call with Dr. Samuel Matheny, May 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/11-call-with-dr-samuel-matheny.m4a"
+      }
+     ]
+    }
+   ],
    "topics": [
     "mchenry-walworth",
     "omaha-packing"
@@ -1210,6 +1409,22 @@
        "title": "Memorial for Pauline Clarkson Frisbie, by her son Jim, May 17, 1987 (under Pauline's Stories)",
        "publisher": "Frisbie family papers (not published online)",
        "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Atlanta, and the Depression budget (from the family calls)",
+     "text": "Jim recalls that his mother studied Romance languages. While Howard interned at Grady Hospital, she went to Atlanta and worked as a secretary, then returned to Nebraska when money ran short. In Stanford, patients sometimes paid in kind; when Howard brought home two hens from a house call, Pauline calmly dispatched them herself the next morning.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, January 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Jim's Stories)",
+       "url": "media/audio/02-call-with-jim-frisbie.m4a"
+      },
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Isaac Ichabod's Stories)",
+       "url": "media/audio/10-call-with-jim-great-grandfather-ichabod.m4a"
       }
      ]
     }
@@ -1327,6 +1542,102 @@
        "url": ""
       }
      ]
+    },
+    {
+     "title": "Inside the Logan Avenue hospital (from the family calls)",
+     "text": "In the recorded calls, Jim describes his father's first hospital as a converted grocery warehouse on Logan Avenue with 14 or 15 beds, one operating room and an X-ray machine. Patients lined the front steps waiting to be seen. Howard later shared the practice with Dr. Julian Wright, delivered a great many babies and did a lot of hip surgery. Jim says Mr. Phillips of the local lumber company recruited Howard from the CCC camp at Coal Creek, Tennessee, and arranged the warehouse.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/03-call-with-jim-rec-center-and-medical-practice.m4a"
+      },
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/04-call-with-jim-how-they-got-to-stanford.m4a"
+      },
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Jim's Stories)",
+       "url": "media/audio/09-call-with-jim-summer-internship-with-father.m4a"
+      }
+     ]
+    },
+    {
+     "title": "House calls during World War II",
+     "text": "Jim's brother Dick recalls that during the war, when Howard had no partner, Abe, who ran the town's only men's clothing store, drove him on house calls for about a year as his contribution to the war effort, and Howard slept in the car between patients. The family's accounts differ on whether Dr. Wright had already joined the practice and was away in military service. The storekeeper's surname is heard on the recording as 'Bernswite' or 'Burnswiege'; its spelling is unconfirmed.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Dick Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/08-call-with-dick-frisbie-abe-burnswiege-and-warren-sisters.m4a"
+      }
+     ]
+    },
+    {
+     "title": "Care across the color line",
+     "text": "Jim says the Logan Avenue hospital did not admit Black patients, so Howard treated them on house calls in Stanford's Black neighborhoods. As a student, Jim once drove an elderly Black woman with gallbladder disease to the later hospital, where the doctors decided not to operate. In one call he wonders whether the reasons were medical or social; in another he concludes that her age made surgery too risky.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/03-call-with-jim-rec-center-and-medical-practice.m4a"
+      },
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Jim's Stories)",
+       "url": "media/audio/09-call-with-jim-summer-internship-with-father.m4a"
+      }
+     ]
+    },
+    {
+     "title": "The Hill-Burton hospital on Portland Avenue",
+     "text": "The new hospital on the hill on Portland Avenue was built with federal Hill-Burton funds and designed by architect Foster Reed Phillips, who, Jim recalls, worked on it very hard with Howard's guidance. The founders met in the Frisbie living room to choose a name honoring Stanford's first fort, which became Fort Logan Hospital. The land bordered the property of the Warren sisters, who did not want to sell; Dick recalls that about five acres were taken by eminent domain. The family's figures for its size differ: about 30 to 35, 40 or 50 beds.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, March 2024 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/05-call-with-jim-other-stanford-stories.m4a"
+      },
+      {
+       "title": "Recorded family-history call with Dick Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/08-call-with-dick-frisbie-abe-burnswiege-and-warren-sisters.m4a"
+      },
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Jim's Stories)",
+       "url": "media/audio/09-call-with-jim-summer-internship-with-father.m4a"
+      },
+      {
+       "title": "Hill-Burton Act (Hospital Survey and Construction Act, 1946)",
+       "publisher": "Encyclopedia.com",
+       "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/hill-burton-act"
+      }
+     ]
+    },
+    {
+     "title": "A founder of family medicine in Kentucky",
+     "text": "Dr. Samuel Matheny, recorded in 2025, calls Howard one of the eight founders of the Kentucky Academy of General Practice and 'the real role model' for a rural family doctor. He remembers a waiting room that was always packed, and Howard taking time to relax and talk with a boy who had come in only for his shots.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Dr. Samuel Matheny, May 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/11-call-with-dr-samuel-matheny.m4a"
+      }
+     ]
+    },
+    {
+     "title": "Teaching his son",
+     "text": "On summers home from Emory, Jim worked alongside his father at the hospital. Howard had him deliver a breech baby, Jim's first, without much warning. The hospital owned an EKG machine that the older doctors had not been trained to use, so Jim, fresh from medical school, ran it.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, April 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Jim's Stories)",
+       "url": "media/audio/09-call-with-jim-summer-internship-with-father.m4a"
+      }
+     ]
     }
    ],
    "topics": [
@@ -1335,6 +1646,7 @@
     "ccc",
     "stanford-ky",
     "ky-rural-medicine",
+    "hill-burton",
     "ky-desegregation"
    ]
   },
@@ -1516,6 +1828,44 @@
        "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
        "publisher": "Frisbie family papers (not published online)",
        "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Running Stanford's rec park, 1950s",
+     "text": "For three summers, in college and early medical school until about 1959, Jim ran the Rotary-sponsored recreation park and Little League in Stanford. He built a tetherball pole so children who did not play baseball could join in, and he still remembered the 300-foot grand slam that won one pennant. At the end of a summer, he arranged a two-inning game between white and Black boys on the park field, which he believed was the town's first integrated baseball game. The principal of Stanford's Black high school sought him out that summer.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, March 2024 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/05-call-with-jim-other-stanford-stories.m4a"
+      },
+      {
+       "title": "Recorded family-history call with Jim Frisbie, March 2024 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/06-call-with-jim-running-the-rec-park.m4a"
+      }
+     ]
+    },
+    {
+     "title": "A warning about Brown v. Board, 1953",
+     "text": "Jim recalled that in his first year at Emory, in 1953, a federal official spoke to his Sunday school class. He told them the Supreme Court would strike down 'separate but equal' the next year, and asked them to prepare their hometown newspaper editors. Jim's brother Dick told him Stanford's schools first admitted a few Black students in 1963 and were fully integrated the following year.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, March 2024 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Howard's Stories)",
+       "url": "media/audio/06-call-with-jim-running-the-rec-park.m4a"
+      }
+     ]
+    },
+    {
+     "title": "How the recordings began",
+     "text": "In the introduction to the recordings, Jim explains that Dr. Samuel Matheny encouraged him to record his memories for an oral-history collection about Stanford. Jim's brother Douglas William Frisbie asked the questions on the calls.",
+     "sources": [
+      {
+       "title": "Recorded family-history call with Jim Frisbie, 2025 (interviewer Douglas William Frisbie)",
+       "publisher": "Frisbie family recordings (audio under Jim's Stories)",
+       "url": "media/audio/01-intro-call-with-jim-frisbie.m4a"
       }
      ]
     }

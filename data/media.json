@@ -214,5 +214,94 @@
    }
   ]
  },
- "_archive": []
+ "_archive": [
+  {
+   "type": "resource",
+   "title": "FFFAA Bulletin, Jan. 1974: Ichabod Frisbie and the Amboy Milling & Elevator Co.",
+   "url": "https://fffaa.org/newsletter/",
+   "caption": "The association's own article on the Red Cloud mill. Related issues: Apr. 1968 (Ichabod's diaries microfilmed), Apr. 1972 ('a pioneer of Iowa and Nebraska'), Jul. 1979, and Winter 2021 (thanks to Josephine Frisbie of Red Cloud). Back issues are in the 1970s folder, and the 1950–2023 index lists every issue.",
+   "publisher": "FFFAA",
+   "person": "I282545129001"
+  },
+  {
+   "type": "resource",
+   "title": "FFFAA Bulletin, Oct. 1968, Oct. 1981, Oct. 1984 and Jan. 1985: Edward #1",
+   "url": "https://fffaa.org/newsletter/",
+   "caption": "Articles on Edward's estate (1968), his history (1981), his origins (1984), and a debate over his wives (1985). Worth checking against the Clerkenwell theory.",
+   "publisher": "FFFAA",
+   "person": "I282643416297"
+  },
+  {
+   "type": "resource",
+   "title": "The Frisbee-Frisbie Genealogy (Edward Selah Frisbee, 1926)",
+   "url": "https://fffaa.org/genealogy-resources/",
+   "caption": "Free PDF from the FFFAA. The first full genealogy of Edward's descendants, likely with entries for the Branford, Southington and Red Cloud generations in this tree.",
+   "publisher": "FFFAA",
+   "person": "I282643416297"
+  },
+  {
+   "type": "resource",
+   "title": "Edward of Branford and His Descendants, vols. I–III (Nora G. Frisbie, 1984–88)",
+   "url": "https://fffaa.org/genealogy-resources/",
+   "caption": "The standard reference, sold by the FFFAA. Vol. I pp. 862–880 cover Edward's origins and Richard of Clerkenwell. Look up the '#' numbers of Ichabod Culpepper, Samuel, Isaac Ichabod and Sylvester to check this tree.",
+   "publisher": "FFFAA",
+   "person": "I282643416297"
+  },
+  {
+   "type": "resource",
+   "title": "The Frisbie Family in the Revolutionary War (Nora G. Frisbie, 1975)",
+   "url": "https://fffaa.org/genealogy-resources/",
+   "caption": "Free PDF with service records, pension applications and a war journal. Check Ichabod Culpepper Frisbie's 1779 militia service and 1832 pension.",
+   "publisher": "FFFAA",
+   "person": "I282545168248"
+  },
+  {
+   "type": "resource",
+   "title": "Origin of the Frisbie Family (England)",
+   "url": "https://fffaa.org/genealogy-resources/",
+   "caption": "Free PDF compiled from FFFAA Bulletins, on the Frisby hamlets of Leicestershire and the family's English roots.",
+   "publisher": "FFFAA",
+   "person": "I282643416297"
+  },
+  {
+   "type": "resource",
+   "title": "Frisbie-Frisbee Family Association Collection (RG 074), Connecticut State Library",
+   "url": "https://ctstatelibrary.org/wp-content/uploads/2015/06/RG_074Frisbie.pdf",
+   "caption": "110 boxes in Hartford, available on request. It includes Ichabod Frisbie material and Amboy Milling flour bags. The finding aid lists what's in each box.",
+   "publisher": "Connecticut State Library",
+   "person": "I282545129001"
+  },
+  {
+   "type": "resource",
+   "title": "Ichabod Frisbie papers, 1862–1865 (Emory University, Rose Library)",
+   "url": "https://search.libraries.emory.edu/catalog/990027679570302486",
+   "caption": "His original Civil War letters to Hannah, an 1862 journal and an 1865 diary. Ask the Rose Library about copies, to add his own words to the site.",
+   "publisher": "Emory University",
+   "person": "I282545129001"
+  },
+  {
+   "type": "resource",
+   "title": "The Red Cloud Chief and other Webster County newspapers",
+   "url": "https://nebnewspapers.unl.edu/",
+   "caption": "Digitized Nebraska papers to about 1923. Search 'Frisbie' and 'Amboy' for mill news, Sylvester and Mary Florence's 1903 wedding, and the family's early years in Red Cloud.",
+   "publisher": "University of Nebraska–Lincoln",
+   "person": "I282545129001"
+  },
+  {
+   "type": "resource",
+   "title": "Stanford, Kentucky oral-history recordings",
+   "url": "https://history.ky.gov/",
+   "caption": "In the introduction to Doug's calls, Jim mentions a collection of recorded life stories from Stanford people, which he thought was held at the library, and that Dr. Samuel Matheny encouraged these recordings. Ask the Lincoln County library or the Kentucky Historical Society about adding them.",
+   "publisher": "Lead from the family recordings",
+   "person": "I282545123542"
+  },
+  {
+   "type": "resource",
+   "title": "FFFAA FrisbieCONNECT and 'Ask Maggie'",
+   "url": "https://fffaa.org/ask-maggie/",
+   "caption": "The association's genealogist answers members' questions. Useful for Edward's origins and to compare this branch with the association's 24,000-entry database.",
+   "publisher": "FFFAA",
+   "person": "I282643416297"
+  }
+ ]
 }
