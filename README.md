@@ -28,8 +28,9 @@ snapshot of it: when the tree changes, re-export it and refresh the site.
 100 years, or no dates at all) appears only as "Living [Surname]", with no dates,
 places, notes, sources or photos. This happens automatically in the converter.
 If someone has died but Ancestry has no death date for them yet, add their ID to
-`knownDeceased` in `data/site.json`. Barbara and James Howard Frisbie are listed
-there now. Adding their death dates on Ancestry is the lasting fix.
+`knownDeceased` in `data/site.json`. Facts from outside sources that aren't on
+Ancestry yet (for example, Barbara's dates from her obituary) go under `corrections`,
+each with its source. Entering them on Ancestry is the lasting fix.
 
 ## Files
 

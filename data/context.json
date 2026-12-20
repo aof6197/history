@@ -1033,8 +1033,64 @@
    ]
   },
   "I282545133262": {
-   "summary": "Barbara Frisbie was born in Stanford, Kentucky, in 1940, one of Dr. Howard and Pauline Frisbie's five children. The 1950 census found her in the family's Stanford household. She grew up as the daughter of the town doctor, at a time when small Kentucky towns were losing their physicians.",
-   "documented": [],
+   "summary": "Barbara 'Barb' Frisbie Malinsky was born in Stanford, Kentucky, in 1939, a daughter of Dr. Howard and Pauline Frisbie. She went on to study sociology at Northwestern and earned a master's degree at Michigan State. That made her one of a growing number of women of her generation to go to graduate school. She married Charles Malinsky in Stanford in 1967 and built a life in southeastern Wisconsin, first as an English teacher and school counselor in Racine and Kenosha, then as a Kenosha real estate broker known around town as the 'Lady in the Hat.' She died in 2024.",
+   "documented": [
+    {
+     "title": "Education",
+     "text": "She attended Colorado College, earned a bachelor's degree in sociology with a minor in psychology from Northwestern University, and earned a master's degree in guidance and college personnel from Michigan State University. In 1966 she earned an English teaching certificate from the University of Wisconsin.",
+     "sources": [
+      {
+       "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
+       "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
+       "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+      }
+     ]
+    },
+    {
+     "title": "Teacher, counselor, and the 'Lady in the Hat'",
+     "text": "She was a residence hall director at UW–Oshkosh, then taught English and counseled students at Horlick High School in Racine and Lincoln Junior High in Kenosha. Later she managed rental property and became a realtor and broker with Century 21, where Kenosha knew her as the 'Lady in the Hat.' She performed in the Kenosha Follies and loved guitar, singing, dancing, tennis and bridge.",
+     "sources": [
+      {
+       "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
+       "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
+       "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+      }
+     ]
+    },
+    {
+     "title": "Marriage, 1967",
+     "text": "She married Charles Malinsky on 30 July 1967 in Stanford, Kentucky.",
+     "sources": [
+      {
+       "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
+       "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
+       "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+      }
+     ]
+    },
+    {
+     "title": "Death, 2024",
+     "text": "Barbara died on 25 September 2024 in Kenosha, Wisconsin. Her husband Charles died before her.",
+     "sources": [
+      {
+       "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
+       "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
+       "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+      }
+     ]
+    },
+    {
+     "title": "Note on her birth year",
+     "text": "Her obituary gives her birth as 5 August 1939. The Ancestry tree has 1940, which is worth correcting there.",
+     "sources": [
+      {
+       "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
+       "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
+       "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+      }
+     ]
+    }
+   ],
    "topics": [
     "stanford-ky",
     "ky-rural-medicine"
@@ -1053,6 +1109,23 @@
     "stanford-ky",
     "ky-rural-medicine"
    ]
+  },
+  "I282547342054": {
+   "summary": "Charles Malinsky married Barbara Frisbie in Stanford, Kentucky, on 30 July 1967, and they made their home in southeastern Wisconsin. He died before Barbara, who died in 2024.",
+   "documented": [
+    {
+     "title": "Marriage, 1967",
+     "text": "Barbara's obituary records their marriage in Stanford, Kentucky, on 30 July 1967, and notes that Charles died before her.",
+     "sources": [
+      {
+       "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
+       "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
+       "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+      }
+     ]
+    }
+   ],
+   "topics": []
   }
  }
 }

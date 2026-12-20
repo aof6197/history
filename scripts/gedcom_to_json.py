@@ -116,10 +116,13 @@ def main():
             i = args.index(name); v = args[i + 1]; del args[i:i + 2]; return v
         return None
     ctx_path, media_path, site_path = opt("--context"), opt("--media"), opt("--site")
-    known_dead = set()
+    known_dead, corrections, fam_corr = set(), {}, {}
     if site_path:
         with open(site_path, encoding="utf-8") as f:
-            known_dead = {x.strip("@") for x in json.load(f).get("knownDeceased", [])}
+            sitecfg = json.load(f)
+        known_dead = {x.strip("@") for x in sitecfg.get("knownDeceased", [])}
+        corrections = sitecfg.get("corrections", {})
+        fam_corr = sitecfg.get("familyCorrections", {})
     ged, out = args[0], args[1]
     recs = parse(ged)
     this_year = datetime.date.today().year
@@ -161,6 +164,29 @@ def main():
                      "children": [c["val"].strip("@") for c in kids(r, "CHIL")],
                      "marriage": {"date": (kid(m, "DATE") or {}).get("val", ""),
                                   "place": (kid(m, "PLAC") or {}).get("val", "")} if m else None})
+    # corrections from data/site.json (facts not yet entered on Ancestry)
+    for pid, c in corrections.items():
+        q = people.get(pid)
+        if not q or q["living"]:
+            continue
+        src = [c["source"]] if c.get("source") else []
+        if c.get("name"):
+            q["name"] = c["name"]
+        for key, label in (("birth", "Birth"), ("death", "Death")):
+            if c.get(key):
+                q[key] = c[key]
+                q[key + "Year"] = year_of(c[key]["date"])
+                q["events"] = [e for e in q["events"] if e["type"] != label]
+                q["events"].insert(0 if key == "birth" else len(q["events"]),
+                                   {"type": label, "date": c[key]["date"], "place": c[key].get("place", ""),
+                                    "detail": "", "year": year_of(c[key]["date"]), "notes": [], "sources": src})
+        q["events"].sort(key=lambda e: e.get("year") or 9999)
+        if src:
+            q["sources"] = q.get("sources", []) + [{"title": src[0]["title"], "page": src[0].get("url", "")}]
+    for fid, c in fam_corr.items():
+        for f in fams:
+            if f["id"] == fid and c.get("marriage"):
+                f["marriage"] = c["marriage"]
     # hide marriage details where either spouse is living
     for f in fams:
         if any(people.get(x, {}).get("living") for x in (f["husband"], f["wife"]) if x):

@@ -4,7 +4,43 @@
  "ancestryUrl": "",
  "knownDeceased": [
   "I282545133262",
-  "I282547342625"
+  "I282547342625",
+  "I282547342054"
  ],
- "_knownDeceased_note": "People who have died but have no death date on Ancestry yet: Barbara Frisbie (I282545133262) and James Howard Frisbie (I282547342625). Once a death record is added on Ancestry, they can be removed from this list."
+ "_knownDeceased_note": "People who have died but have no death record on Ancestry yet: Barbara Frisbie Malinsky (I282545133262), James Howard Frisbie (I282547342625) and Charles Malinsky (I282547342054). Remove them once their deaths are entered on Ancestry.",
+ "corrections": {
+  "I282545133262": {
+   "name": "Barbara Frisbie Malinsky",
+   "birth": {
+    "date": "5 Aug 1939",
+    "place": "Stanford, Lincoln, Kentucky, USA"
+   },
+   "death": {
+    "date": "25 Sep 2024",
+    "place": "Kenosha, Wisconsin, USA"
+   },
+   "source": {
+    "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
+    "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
+    "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+   }
+  },
+  "I282547342054": {
+   "name": "Charles Malinsky",
+   "source": {
+    "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
+    "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
+    "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+   }
+  }
+ },
+ "_corrections_note": "Facts taken from outside sources and not yet entered on Ancestry. Each one names its source. Remove an entry once Ancestry has the fact.",
+ "familyCorrections": {
+  "F3": {
+   "marriage": {
+    "date": "30 Jul 1967",
+    "place": "Stanford, Kentucky, USA"
+   }
+  }
+ }
 }
