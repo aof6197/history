@@ -40,7 +40,19 @@
     "place": ""
    },
    "source": {
-    "title": "Family information (provided by the site owner, December 2026)",
+    "title": "Family information and the family's 'Life Image' of Howard I. Frisbie",
+    "publisher": "",
+    "url": ""
+   },
+   "birth": {
+    "date": "Sep 1935",
+    "place": "Lexington, Fayette, Kentucky, USA"
+   }
+  },
+  "I282545130115": {
+   "name": "Patricia Gertrude Frisbee",
+   "source": {
+    "title": "Family write-up (Jim Frisbie, 2019)",
     "publisher": "",
     "url": ""
    }

@@ -29,7 +29,7 @@
   const firstDeceased = Object.values(P).filter(p => !p.living).sort((a, b) => (b.birthYear || 0) - (a.birthYear || 0))[0];
   let focus = (location.hash.match(/p=([\w]+)/) || [])[1];
   if (!P[focus]) focus = P[site.homePerson] ? site.homePerson : firstDeceased.id;
-  let view = (location.hash.match(/v=(\w+)/) || [])[1] === "timeline" ? "timeline" : "tree";
+  let view = ["timeline", "archive"].includes((location.hash.match(/v=(\w+)/) || [])[1]) ? (location.hash.match(/v=(\w+)/) || [])[1] : "tree";
   let tab = "life";
 
   // ---------- svg setup ----------
@@ -172,10 +172,46 @@
   }
 
   function draw(animate) {
+    const arch = view === "archive";
+    d3.select("#archive").attr("hidden", arch ? null : true);
+    d3.selectAll("#chart, .zoom, #hint").style("display", arch ? "none" : null);
+    if (arch) return drawArchive();
     view === "tree" ? drawTree() : drawTimeline();
     d3.select("#hint").text(view === "tree" ? "Click anyone to center the tree on them · drag to move · scroll to zoom" : "Each bar is a lifetime; shaded bands are historical events · click a bar to open that person");
     svg.attr("aria-label", view === "tree" ? `Family tree centered on ${P[focus].name}` : "Timeline of lifetimes and historical events");
     recenter(animate);
+  }
+
+  // ---------- archive ----------
+  let archFilter = "all";
+  function archiveItems() {
+    const items = [];
+    Object.values(P).forEach(p => (p.stories || []).forEach(st => items.push({ ...st, pid: p.id })));
+    (data.archive || []).forEach(st => items.push({ ...st, pid: st.person || null }));
+    return items;
+  }
+  function drawArchive() {
+    const items = archiveItems();
+    const kinds = [["all", "Everything"], ["photo", "Photos"], ["document", "Documents"], ["story", "Stories"]];
+    const shown = items.filter(i => archFilter === "all" || i.type === archFilter)
+      .sort((a, b) => ((P[a.pid]?.birthYear) || 9999) - ((P[b.pid]?.birthYear) || 9999));
+    const el = d3.select("#archive");
+    el.html(`<h2>Family Archive</h2>
+      <p class="intro">Every photo, document and family story on this site in one place. Click a person's name to see the item in the context of their life. Family stories are shared in the family's own words. Where they differ from the records, the person's “Their times” tab explains.</p>
+      <div class="filters">${kinds.map(([k, l]) => `<button data-k="${k}" aria-pressed="${k === archFilter}">${l} (${k === "all" ? items.length : items.filter(i => i.type === k).length})</button>`).join("")}</div>
+      <div class="arch-grid">${shown.map((it, n) => `<div class="arch-item">
+        ${it.type === "photo" && it.file ? `<img src="${esc(safeUrl(it.file))}" alt="${esc(it.title)}" loading="lazy" data-n="${n}">` : ""}
+        <span class="kind">${esc(it.type)}</span><h4>${esc(it.title)}</h4>
+        ${it.caption ? `<p>${esc(it.caption)}</p>` : it.text ? `<p>${esc(short(it.text, 180))}</p>` : ""}
+        ${it.pid && P[it.pid] ? `<div class="who">About: <button class="plink" data-id="${esc(it.pid)}" data-open="stories">${esc(P[it.pid].name)}</button></div>` : ""}
+        ${it.file && it.type !== "photo" ? `<a href="${esc(safeUrl(it.file))}" target="_blank" rel="noopener">Open ${esc(it.file.split(".").pop().toUpperCase())}</a>` : ""}
+      </div>`).join("")}</div>`);
+    el.selectAll(".filters button").on("click", function () { archFilter = this.dataset.k; drawArchive(); });
+    el.selectAll(".plink").on("click", function () { tab = "stories"; view = "tree"; d3.selectAll(".views button").attr("aria-selected", function () { return this.dataset.view === view; }); setFocus(this.dataset.id); });
+    el.selectAll("img").on("click", function () {
+      const lb = d3.select("body").append("div").attr("class", "lightbox").on("click", () => lb.remove());
+      lb.append("img").attr("src", this.src).attr("alt", this.alt); lb.append("p").text(this.alt);
+    });
   }
 
   // ---------- panel ----------
@@ -278,7 +314,12 @@
     const photos = stories.filter(s => s.type === "photo" && s.file);
     const other = stories.filter(s => !(s.type === "photo" && s.file));
     return (photos.length ? `<div class="gallery">${photos.map(s => `<figure><img src="${esc(safeUrl(s.file))}" alt="${esc(s.title || s.caption || p.name)}" loading="lazy"><figcaption>${esc(s.caption || s.title || "")}</figcaption></figure>`).join("")}</div>` : "") +
-      other.map(s => `<div class="card"><h4>${esc(s.title || "Story")}</h4>${s.text ? `<div class="story-text">${esc(s.text)}</div>` : ""}${s.file ? `<p><a href="${esc(safeUrl(s.file))}" target="_blank" rel="noopener">Open ${esc(s.file.split(".").pop().toUpperCase())}</a></p>` : ""}</div>`).join("");
+      (photos.length ? photos.filter(s => s.caption).map(s => `<p class="credit">${esc(s.title)}: ${esc(s.caption)}</p>`).join("") : "") +
+      other.map(s => `<div class="card"><h4>${esc(s.title || "Story")}</h4>
+        ${s.caption ? `<p>${esc(s.caption)}</p>` : ""}
+        ${s.text ? (s.text.length > 700 ? (() => { const cut = s.text.lastIndexOf(" ", 600); return `<div class="story-text">${esc(s.text.slice(0, cut))}</div><details class="story"><summary>Continue reading</summary><div class="story-text">${esc(s.text.slice(cut))}</div></details>`; })() : `<div class="story-text">${esc(s.text)}</div>`) : ""}
+        ${s.file ? `<p><a href="${esc(safeUrl(s.file))}" target="_blank" rel="noopener">Open ${esc(s.file.split(".").pop().toUpperCase())}</a></p>` : ""}
+        ${s.credit ? `<p class="credit">${esc(s.credit)}</p>` : ""}</div>`).join("");
   }
 
   function dedupeSources(p) {
@@ -325,7 +366,7 @@
   });
   d3.selectAll(".views button").attr("aria-selected", function () { return this.dataset.view === view; });
 
-  function updateHash() { history.replaceState(null, "", `#p=${focus}${view === "timeline" ? "&v=timeline" : ""}`); }
+  function updateHash() { history.replaceState(null, "", `#p=${focus}${view !== "tree" ? "&v=" + view : ""}`); }
   function setFocus(id) {
     if (!P[id]) return;
     focus = id; updateHash();

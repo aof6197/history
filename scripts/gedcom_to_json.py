@@ -206,6 +206,7 @@ def main():
         for pid, items in med.get("people", {}).items():
             if pid in people and not people[pid]["living"]:
                 people[pid]["stories"] = items
+        data["archive"] = med.get("_archive", [])
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     n_living = sum(p["living"] for p in people.values())

@@ -22,6 +22,8 @@ snapshot of it: when the tree changes, re-export it and refresh the site.
     item links to its source.
   - *Stories*: photos, documents and written stories you add.
   - *Sources*: the genealogical records from Ancestry plus the historical sources.
+- **Archive view**: every photo, document and family story in one place, filterable,
+  with links back to the person each item is about.
 - **Search** by name. Links can point to a specific person: `…/#p=I282545129001`.
 
 **Privacy:** anyone who may be living (no death record and born within the last
@@ -78,7 +80,13 @@ To add them:
      {"type": "story", "title": "What Grandma remembered", "text": "Type the story right here…"}
    ]
    ```
-4. Re-run the converter (step 2 above) and push.
+4. Items that aren't about one person go in the `_archive` list in `data/media.json`
+   (add `"person": "<ID>"` to link one). They appear in the Archive view.
+5. Re-run the converter (step 2 above) and push.
+
+**Before publishing family papers,** remove email addresses and the names, birth dates or
+addresses of living relatives. The site is public. Family accounts that disagree with
+records are kept, and the person's "Their times" tab notes the difference.
 
 Keep images under about 1 MB each (2000 px on the long side is plenty).
 

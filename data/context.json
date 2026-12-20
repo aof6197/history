@@ -538,6 +538,58 @@
      "url": "https://ccat.sas.upenn.edu/goldenage/exp/ex_p3_2.htm"
     }
    ]
+  },
+  "ccc": {
+   "title": "The Civilian Conservation Corps, 1933–1942",
+   "years": [
+    1933,
+    1942
+   ],
+   "place": "Camps across the United States",
+   "text": "The CCC was a New Deal work-relief program that put young unemployed men to work in forests and parks. It ran its camps on military lines, and many recruits arrived underweight and in poor health. Each camp had a doctor who examined the men, taught hygiene and first aid, and treated illness and injury, with serious cases sent to local hospitals at government expense. Young physicians found steady work there in Depression years when private practice paid little.",
+   "sources": [
+    {
+     "title": "Into the Woods: The First Year of the Civilian Conservation Corps (Prologue, Fall 2006)",
+     "publisher": "National Archives",
+     "url": "https://www.archives.gov/publications/prologue/2006/fall/ccc.html"
+    },
+    {
+     "title": "Man-building in the CCC (Regional Review)",
+     "publisher": "National Park Service",
+     "url": "https://www.nps.gov/parkhistory/online_books/regional_review/vol5-2-3j.htm"
+    },
+    {
+     "title": "Parks, Politics, and the People, ch. 4",
+     "publisher": "National Park Service",
+     "url": "https://www.nps.gov/parkhistory/online_books/wirth2/chap4b.htm"
+    }
+   ]
+  },
+  "ky-desegregation": {
+   "title": "Desegregating Kentucky's schools, 1954–1960s",
+   "years": [
+    1954,
+    1965
+   ],
+   "place": "Kentucky",
+   "text": "Kentucky had required separate schools under the 1904 Day Law. The Supreme Court's Brown v. Board of Education decision in 1954 struck that system down, and many Kentucky districts integrated with little open conflict. Others resisted. In 1956, Governor A. B. 'Happy' Chandler sent the National Guard and state police to escort Black students into Sturgis High School. Even after classrooms integrated, Black athletes and teams still faced segregated facilities and hostile crowds, and small-town school boards moved at very different speeds.",
+   "sources": [
+    {
+     "title": "Moments in Kentucky: Day Law",
+     "publisher": "Kentucky Historical Society",
+     "url": "https://apps.legislature.ky.gov/LegislativeMoments/moments04RS/36_web_leg_history.html"
+    },
+    {
+     "title": "Sturgis and Clay: Showdown for Desegregation in Kentucky Education",
+     "publisher": "Kentucky National Guard History",
+     "url": "https://kynghistory.ky.gov/Media/Publications/Documents/sturgisandclayky1956.pdf"
+    },
+    {
+     "title": "Legislative moment: integration of high school sports",
+     "publisher": "Kentucky Historical Society",
+     "url": "https://apps.legislature.ky.gov/LegislativeMoments/Moments18RS/web/legislative%20moment%2036.pdf"
+    }
+   ]
   }
  },
  "eras": [
@@ -612,6 +664,12 @@
    "start": 1935,
    "end": 1935,
    "topic": "flood-1935"
+  },
+  {
+   "label": "School desegregation in Kentucky",
+   "start": 1954,
+   "end": 1963,
+   "topic": "ky-desegregation"
   }
  ],
  "people": {
@@ -657,9 +715,37 @@
      ]
     },
     {
+     "title": "One of the 1644 petitioners for Totoket",
+     "text": "The National Register nomination for the Edward Frisbie Homestead names Edward Frisbie (1620?–1690) as one of the 42 people who petitioned the New Haven Colony for land at Totoket in 1644. It also says the Frisbies were one of six families granted land in Branford's fifth division of common land in 1671. It describes later Frisbies of Stony Creek as 'salt-water farmers', combining farming, oystering, shipbuilding and trade.",
+     "sources": [
+      {
+       "title": "National Register of Historic Places Inventory–Nomination Form: Edward Frisbie Homestead, Branford, Connecticut",
+       "publisher": "U.S. Department of the Interior (copy under Edward's Stories)",
+       "url": "media/edward/edward-frisbie-homestead-national-register-nomination.pdf"
+      }
+     ]
+    },
+    {
+     "title": "How did Edward get to Connecticut? (an unproven theory)",
+     "text": "Research in the family's files traces a Richard Frisby who sailed to Virginia in 1620, returned to London's Clerkenwell parish by 1625, and disappears from the parish books after 1634. That suggests he joined the Great Puritan Migration of 1635. Twenty-four of the 34 family names among Branford's first settlers also appear in Clerkenwell's parish books, and many of those settlers came by way of Wethersfield. The researcher concludes that Edward may well have been Richard's son, born about 1621, but stresses that no record proves it, and that the long-repeated Virginia connection rests on assumption.",
+     "sources": [
+      {
+       "title": "Research pages 866–869 from a published Frisbie family genealogy, on Richard Frisby of Virginia and Clerkenwell",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
      "title": "Research note: birthplace",
-     "text": "The tree gives his birthplace as Branford in 1620, but Branford was not settled until 1644. The genealogies above estimate his birth year and do not name a birthplace, which was most likely in England. That detail is worth correcting on Ancestry.",
-     "sources": []
+     "text": "The tree gives his birthplace as Branford in 1620, but Branford was not settled until 1644. The research above points to England, possibly London's Clerkenwell parish, which is worth correcting on Ancestry.",
+     "sources": [
+      {
+       "title": "Research pages 866–869 from a published Frisbie family genealogy, on Richard Frisby of Virginia and Clerkenwell",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
     }
    ],
    "topics": [
@@ -907,6 +993,69 @@
        "url": "https://ctstatelibrary.org/wp-content/uploads/2015/06/RG_074Frisbie.pdf"
       }
      ]
+    },
+    {
+     "title": "Family accounts: the diary and the mill",
+     "text": "Family write-ups recall the opening of his wartime diary ('Now little diary, will thou be discreet…'). They say he once recorded his belief, after seeing a Black soldier unjustly punished, that someday a man would be judged as a man, and that he counted the letters he wrote to his wife against the ones she sent back. They also say he bought the Amboy mill outright in 1892, forming the Amboy Milling and Elevator Company, and that after a fire it was rebuilt in concrete in 1915. Its products included self-rising pancake flour, and it supplied Father Flanagan's Boys Home in Omaha. In the family's telling he was a teetotaler and a great reader of Harper's.",
+     "sources": [
+      {
+       "title": "“Frisbie Genealogy,” family write-up, 2024 (under Isaac's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "“The Ichabod Frisbie Family, Version 1,” Jim Frisbie's draft family history, 2019",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Daughter Daisy and Emory University",
+     "text": "Family accounts say his daughter Daisy, born in Red Cloud in 1878, married Harvey Cox. Harvey Warren Cox was president of Emory University from 1920 to 1942. That family tie is why Howard later interned at Emory's Grady Hospital and Jim studied at Emory.",
+     "sources": [
+      {
+       "title": "“Frisbie Genealogy,” family write-up, 2024 (under Isaac's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "Cox, Harvey Warren, 1875–1944 (President of Emory University, 1920–1942)",
+       "publisher": "SNAC Cooperative, citing Emory University's Harvey Warren Cox papers",
+       "url": "https://snaccooperative.org/view/61719185"
+      },
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Where family accounts differ from the records",
+     "text": "The family write-ups don't always match the documents. They name his regiment as the 24th Iowa, but Emory's catalog of his own papers says Company F, 35th Iowa Infantry. They name his first wife as 'Martha Atwater', but his letters were written to Hannah Patmor, whom he married in 1861, and the tree records Hannah Thompson Patmore as Sylvester's mother. They date his move to Red Cloud to 1874–75, but an 1878 newspaper said the Potter & Frisby partners had been in Red Cloud for six years. The site gives both, and treats the records as the stronger evidence.",
+     "sources": [
+      {
+       "title": "“Frisbie Genealogy,” family write-up, 2024 (under Isaac's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "“The Ichabod Frisbie Family, Version 1,” Jim Frisbie's draft family history, 2019",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "Ichabod Frisbie papers, 1862–1865",
+       "publisher": "Emory University Libraries",
+       "url": "https://search.libraries.emory.edu/catalog/990027679570302486"
+      },
+      {
+       "title": "The Potter Family",
+       "publisher": "Willa Cather Foundation",
+       "url": "https://www.willacather.org/potter-family"
+      }
+     ]
     }
    ],
    "topics": [
@@ -952,6 +1101,27 @@
        "url": "https://nebnewspapers.unl.edu/lccn/sn84022835/1918-08-29/ed-1/seq-1/"
       }
      ]
+    },
+    {
+     "title": "Salesman for the Amboy mill",
+     "text": "Family accounts say Ichabod's three sons ran the Amboy Milling and Elevator Company together: Sylvester as salesman, Frank on finances and Charlie running the mill. Sylvester and Mary Florence lived in a house built in 1901 across the road from the mill, where Howard and Patricia grew up. In the Depression, Sylvester sent a monthly gunny sack of cracked-wheat breakfast cereal to Howard's young family in Stanford.",
+     "sources": [
+      {
+       "title": "“Frisbie Genealogy,” family write-up, 2024 (under Isaac's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "“The Ichabod Frisbie Family, Version 1,” Jim Frisbie's draft family history, 2019",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
     }
    ],
    "topics": [
@@ -981,17 +1151,79 @@
    ]
   },
   "I282545117099": {
-   "summary": "Pauline Clarkson was born in Omaha in 1906, the year the Meat Inspection Act was passed in response to conditions in packing houses like Omaha's. She married Howard Frisbie in 1932, in the depths of the Depression, and spent the rest of her life in Stanford, Kentucky, as a doctor's wife who raised five children. She died in nearby Danville in 1987.",
-   "documented": [],
+   "summary": "Pauline Lucetta Clarkson was born in Omaha in 1906, the year the Meat Inspection Act was passed in response to conditions in packing houses like Omaha's. She loved painting, poetry and music, and studied languages at the University of Nebraska. She married Howard Frisbie and came to Stanford, Kentucky, in the Depression, when the family's food budget was 50 cents a day. She raised five children and spent decades in community work: 26 years in the PTA, several terms as president of the Woman's Club, and a successful campaign for the county library. At a PTA vote on letting the Black high school's team use the white school's gym, she was the first to stand in favor. She moved to Danville in 1982 and died there in 1987.",
+   "documented": [
+    {
+     "title": "Omaha girlhood and the University of Nebraska",
+     "text": "Her son Jim's memorial gives her full name as Pauline Lucetta Clarkson and her birth as December 20, 1906, in Omaha. It describes her love of painting, poetry and music (her Stanford home had hand-painted Christmas decorations and old Caruso recordings) and her study of languages at the University of Nebraska.",
+     "sources": [
+      {
+       "title": "Memorial for Pauline Clarkson Frisbie, by her son Jim, May 17, 1987 (under Pauline's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Depression years in Stanford",
+     "text": "The memorial recalls a household food budget of 50 cents a day, Pauline building coal fires on frosty mornings, and pans of 'Grandfather's breakfast food', the cracked-wheat cereal the Amboy mill sent from Nebraska.",
+     "sources": [
+      {
+       "title": "Memorial for Pauline Clarkson Frisbie, by her son Jim, May 17, 1987 (under Pauline's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "PTA, Woman's Club, and the county library",
+     "text": "She belonged to the PTA for 26 years and served several terms as president of the Woman's Club. She helped win a county library tax that established the Hugh Helm Library and was its treasurer for several years. She also served on the Women's Auxiliary of Fort Logan Hospital. She was once offered a seat on the school board but declined on her husband's advice, a lost opportunity her son believed saddened her.",
+     "sources": [
+      {
+       "title": "Memorial for Pauline Clarkson Frisbie, by her son Jim, May 17, 1987 (under Pauline's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Standing up at the PTA",
+     "text": "When a PTA meeting was asked who favored letting the Lincoln High (Black) players use the gym, Pauline was the only one who stood, until she persuaded her friend Alice Baxter to stand with her.",
+     "sources": [
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Later years",
+     "text": "After losing two husbands in Stanford, she moved to Danville in 1982, joined the Woman's Club there, and kept making trips back to see her Stanford friends.",
+     "sources": [
+      {
+       "title": "Memorial for Pauline Clarkson Frisbie, by her son Jim, May 17, 1987 (under Pauline's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    }
+   ],
    "topics": [
     "omaha-packing",
     "dust-bowl",
     "stanford-ky",
-    "ky-rural-medicine"
+    "ky-rural-medicine",
+    "ky-desegregation"
    ]
   },
   "I282545123542": {
-   "summary": "Howard I. Frisbie was born in Red Cloud in 1905, the grandson of the Civil War hospital steward and mill owner, and grew up in Webster County. He became a physician and surgeon, married Pauline Clarkson in 1932, and set up practice in Stanford, Kentucky. He was a small-town doctor at a time when rural Kentucky was losing its doctors. He died in Stanford in 1969.",
+   "summary": "Howard I. Frisbie was born in Red Cloud in 1905, the grandson of the Civil War hospital steward and mill owner, and grew up across the road from the family's Amboy mill. Polio in childhood left him with a weak left leg, but he played high school football, graduated from the University of Nebraska, taught high school in Valentine to pay for medical school, and interned at Grady Memorial Hospital in Atlanta. After a year as a CCC camp doctor in Tennessee, he was recruited to Stanford, Kentucky, in 1935, as the town's older doctors were retiring. There he turned a warehouse into the county's first hospital and practiced as a country doctor for more than thirty years: surgery in the morning, office visits in the afternoon, house calls at night, often paid in chickens and crops. He also led the push to bring jobs to Lincoln County after World War II and lost his school-board seat over a vote to let the Black high school's basketball team practice in the white school's gym. He died suddenly at work in 1969.",
    "documented": [
     {
      "title": "Physician and surgeon, 1950 census",
@@ -1005,29 +1237,142 @@
      ]
     },
     {
-     "title": "Family stories",
-     "text": "Ancestry lists a 'Life Image' story for Howard and a story by his son James Frisbie about one of Howard's patients. Add those files to the site (see the README) and they'll appear under Stories & photos.",
-     "sources": []
+     "title": "University of Nebraska, and the road to medicine",
+     "text": "The University of Nebraska yearbook lists Howard I. Frisbie of Red Cloud in Arts and Sciences, a member of Omega Beta Pi and the Nu Meds premedical society. The family biography adds that he spent a year at Nebraska Wesleyan, taught for two years at Valentine (Nebraska) High School to save for medical school, earned his medical degree at the University of Nebraska, and interned for two years at Grady Memorial Hospital, Emory University's teaching hospital, where his great-aunt Daisy's husband, Harvey Cox, was president.",
+     "sources": [
+      {
+       "title": "University of Nebraska yearbook page listing Howard I. Frisbie of Red Cloud",
+       "publisher": "Family papers (image under Howard's Stories)",
+       "url": "media/howard/howard-frisbie-university-of-nebraska-yearbook.jpg"
+      },
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "Cox, Harvey Warren, 1875–1944 (President of Emory University, 1920–1942)",
+       "publisher": "SNAC Cooperative, citing Emory University's Harvey Warren Cox papers",
+       "url": "https://snaccooperative.org/view/61719185"
+      }
+     ]
+    },
+    {
+     "title": "CCC camp doctor, then recruited to Stanford",
+     "text": "Because of his childhood polio, he served as camp physician at a Civilian Conservation Corps camp in Coal Creek, Tennessee. Two Stanford men, Jimmy Phillips and Joe Petus, recruited him while the town faced the retirement of several local doctors, and he arrived in 1935. In return, he was effectively given a warehouse on Logan Avenue to run. It became a 15-bed hospital and clinic.",
+     "sources": [
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Founding member of Kentucky's family-practice academy",
+     "text": "In a 2006 KAFP Journal column, Dr. Samuel Matheny, who grew up near Crab Orchard and later chaired family medicine at the University of Kentucky, says his own path to medicine began with Howard Frisbie. He describes Howard as a charter member of the Kentucky Academy of General Practice in 1948 and the doctor who started Lincoln County's first hospital. He recalls Howard's house calls to the family farm, his setting broken bones and delivering babies, and his kind encouragement of a boy who wanted to become a doctor.",
+     "sources": [
+      {
+       "title": "Samuel C. Matheny, MD, “Of Policies and Pipelines: Family Doctors Make a Difference,” KAFP Journal 55 (Summer 2006)",
+       "publisher": "Kentucky Academy of Family Physicians (copy in family papers)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "From a 15-bed clinic to Fort Logan Hospital",
+     "text": "The Logan Avenue hospital and clinic ran until about 1964–65, when a 40-bed hospital built with federal funds replaced it. That was the county's first nonprofit hospital, and Pauline later served on its Women's Auxiliary.",
+     "sources": [
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "Memorial for Pauline Clarkson Frisbie, by her son Jim, May 17, 1987 (under Pauline's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Rebuilding Stanford after World War II",
+     "text": "According to the family biography, which draws on his daughter Mary Lou's 1961 college paper, Howard was president of the County Development Association. It modernized the water system, bought land for industry and raised local money for new factories, to keep families from leaving for Midwestern cities. Stanford was named the 'most improved community' in 1965.",
+     "sources": [
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "The school board and the gym vote",
+     "text": "Howard served on the school board for about ten years. He improved the science curriculum and started a Rotary loan fund for students' college and vocational education. As desegregation began, he voted to let the all-Black Lincoln High basketball team practice in the white school's gym, and he lost his seat for it. At a PTA meeting, Pauline was the only person to stand in favor of the same thing until she persuaded a friend to join her. According to the family, local schools were fully integrated by 1963.",
+     "sources": [
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "A medical observation, confirmed by his son",
+     "text": "The family records that around 1937 he used artificial insemination for a patient, when reports of the procedure were rare. He also noticed early-morning confusion in older hip-fracture patients. His son Jim later linked it to a circadian rhythm in pulmonary embolism, in research published in 1994.",
+     "sources": [
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
     }
    ],
    "topics": [
     "red-cloud-mills",
     "dust-bowl",
+    "ccc",
     "stanford-ky",
-    "ky-rural-medicine"
+    "ky-rural-medicine",
+    "ky-desegregation"
    ]
   },
   "I282545130115": {
-   "summary": "Patricia G. Frisbee was born in Nebraska around 1914, and the 1930 census found her in her parents' household at Pleasant Hill, in Webster County. She was a teenager when drought, dust storms and the 1935 flood hit the Republican River valley.",
-   "documented": [],
+   "summary": "Patricia Gertrude Frisbee was born in Nebraska around 1914 and grew up in her parents' house across the road from the family's Amboy mill. The 1930 census found her in the household at Pleasant Hill, Webster County. She was a teenager when drought, dust storms and the 1935 flood hit the Republican River valley.",
+   "documented": [
+    {
+     "title": "Growing up at Amboy",
+     "text": "A family account names her as Patricia Gertrude and says she and her brother Howard grew up in the 1901 house across the road from the Amboy mill.",
+     "sources": [
+      {
+       "title": "“The Ichabod Frisbie Family, Version 1,” Jim Frisbie's draft family history, 2019",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    }
+   ],
    "topics": [
     "dust-bowl",
     "flood-1935"
    ]
   },
   "I282545133195": {
-   "summary": "Mary Lou Frisbie was born in Lincoln County, Kentucky, in 1937, and grew up in Stanford as the daughter of the town doctor. She died young, in 1961, and is buried in Stanford.",
-   "documented": [],
+   "summary": "Mary Lou Frisbie was born in Lincoln County, Kentucky, in 1937, and grew up in Stanford as the town doctor's eldest daughter. Jim remembered riding down the hill with her in a wagon from their first rented house on Logan Avenue. In 1961, for a college paper, she interviewed her father about the town's effort to revitalize itself, and her account is how the family knows that story today. She died that October, at 24, and is buried in Stanford.",
+   "documented": [
+    {
+     "title": "Her 1961 college paper",
+     "text": "Mary Lou's interview with her father about Stanford's postwar development effort, including the County Development Association, the water system, the new factories and the volunteer recreation programs, is summarized in the family's 'Life Image' of Howard. It preserves his own words about a town 'raising itself by its own bootstraps.'",
+     "sources": [
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    }
+   ],
    "topics": [
     "stanford-ky"
    ]
@@ -1097,17 +1442,88 @@
    ]
   },
   "I282547342625": {
-   "summary": "James Howard 'Jim' Frisbie, Howard and Pauline's son, was born in Kentucky around 1936 and grew up in Stanford, where his father practiced medicine. He helped preserve family memory: a story he wrote, based on one of his father's patients, is saved in the family's Ancestry tree. He died on 4 November 2026.",
+   "summary": "James Howard 'Jim' Frisbie was born in Lexington, Kentucky, in September 1935, just as his father arrived to practice in Stanford, and grew up on the doctor's rounds in Lincoln County. He earned his MD at Emory in 1957, trained at Washington University in St. Louis and Marquette, and served as an internist in Vietnam during the Tet Offensive. He then spent about twenty years at the VA researching blood clots in spinal-cord-injury patients, publishing more than 100 papers and lecturing at Harvard from 1973 to 2009. He was also the family's storyteller and historian: he wrote 'A Vigil for Dewey', the 'Life Image' of his father, his mother's eulogy and the first drafts of the family genealogy. He died on 4 November 2026.",
    "documented": [
     {
-     "title": "A story about his father's practice",
-     "text": "The family's Ancestry tree holds a story file ('ss.Dewey.3') described as written by James Frisbie and based on a patient his father Howard treated. Once the file is added to the site, it will appear under Howard's Stories tab.",
-     "sources": []
+     "title": "Medical training",
+     "text": "Undergraduate and MD at Emory University (MD 1957); a psychiatry fellowship at Washington University in St. Louis; a medicine residency at Marquette in Milwaukee, ending in 1966; later fellowships in cardiology (Washington University) and molecular biology (University of Connecticut).",
+     "sources": [
+      {
+       "title": "“Jim Bio” (family biography; text under Jim's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Vietnam",
+     "text": "Drafted after his residency, he trained at Fort Sam Houston and served in Vietnam as an internist during the Tet Offensive.",
+     "sources": [
+      {
+       "title": "“Jim Bio” (family biography; text under Jim's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Spinal cord injury research at the VA",
+     "text": "At the VA, he spent about twenty years studying blood clots, a dangerous complication for spinal-cord-injury patients, and published more than 100 papers. From 1973 to 2009 he lectured at Harvard, teaching VA faculty about spinal cord injury. The family biography credits him with confirming, in 1994, a circadian rhythm in pulmonary embolism that his father had suspected decades earlier.",
+     "sources": [
+      {
+       "title": "“Jim Bio” (family biography; text under Jim's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Keeper of the family's stories",
+     "text": "Jim wrote 'A Vigil for Dewey', about one of his father's first nights as a Stanford doctor, along with the 'Life Image' of his father, the memorial for his mother, and a 2019 draft history of the Ichabod Frisbie family. As a small boy he waited by a coal stove for 'Grandfather's cereal' from the Amboy mill to cook.",
+     "sources": [
+      {
+       "title": "“Jim Bio” (family biography; text under Jim's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "Memorial for Pauline Clarkson Frisbie, by her son Jim, May 17, 1987 (under Pauline's Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      },
+      {
+       "title": "“The Ichabod Frisbie Family, Version 1,” Jim Frisbie's draft family history, 2019",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "title": "Note on his birth",
+     "text": "The family biography gives his birth as September 1935 in Lexington, Kentucky. The Ancestry tree has 'about 1936' with three different places. The site uses the family's date.",
+     "sources": [
+      {
+       "title": "“Life Image: Howard I. Frisbie” (family biography; full text under Stories)",
+       "publisher": "Frisbie family papers (not published online)",
+       "url": ""
+      }
+     ]
     }
    ],
    "topics": [
     "stanford-ky",
-    "ky-rural-medicine"
+    "ky-rural-medicine",
+    "ky-desegregation"
    ]
   },
   "I282547342054": {
