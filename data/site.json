@@ -1,5 +1,10 @@
 {
  "title": "Frisbie Family History",
  "homePerson": "I282545123542",
- "ancestryUrl": ""
+ "ancestryUrl": "",
+ "knownDeceased": [
+  "I282545133262",
+  "I282547342625"
+ ],
+ "_knownDeceased_note": "People who have died but have no death date on Ancestry yet: Barbara Frisbie (I282545133262) and James Howard Frisbie (I282547342625). Once a death record is added on Ancestry, they can be removed from this list."
 }

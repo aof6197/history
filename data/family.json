@@ -288,7 +288,7 @@
      },
      {
       "title": "Family stories",
-      "text": "Ancestry lists a 'Life Image' story for Howard and a story written by James Frisbie about one of Howard's patients. Add those files to the site (see the README) and they'll appear under Stories & photos.",
+      "text": "Ancestry lists a 'Life Image' story for Howard and a story by his son James Frisbie about one of Howard's patients. Add those files to the site (see the README) and they'll appear under Stories & photos.",
       "sources": []
      }
     ],
@@ -885,8 +885,83 @@
   "I282545133262": {
    "id": "I282545133262",
    "sex": "F",
-   "name": "Living Frisbie",
-   "living": true
+   "name": "Barbara Frisbie",
+   "surname": "Frisbie",
+   "living": false,
+   "birth": {
+    "date": "1940",
+    "place": "Stanford, Lincoln, Kentucky, USA"
+   },
+   "death": null,
+   "birthYear": 1940,
+   "deathYear": null,
+   "events": [
+    {
+     "type": "Birth",
+     "date": "1940",
+     "place": "Stanford, Lincoln, Kentucky, USA",
+     "detail": "",
+     "year": 1940,
+     "notes": [],
+     "sources": [
+      {
+       "title": "1950 United States Federal Census",
+       "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+      }
+     ]
+    },
+    {
+     "type": "Residence",
+     "date": "1950",
+     "place": "Stanford, Lincoln, Kentucky, USA",
+     "detail": "",
+     "year": 1950,
+     "notes": [
+      "Relation to Head of House: Daughter; Marital Status: Never Married"
+     ],
+     "sources": [
+      {
+       "title": "1950 United States Federal Census",
+       "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+      }
+     ]
+    },
+    {
+     "type": "Residence",
+     "date": "",
+     "place": "Stanford, Lincoln, Kentucky",
+     "detail": "",
+     "year": null,
+     "notes": [],
+     "sources": [
+      {
+       "title": "1950 United States Federal Census",
+       "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+      }
+     ]
+    }
+   ],
+   "notes": [],
+   "occupation": "",
+   "media": [],
+   "sources": [
+    {
+     "title": "U.S., Family History Books",
+     "page": "The Frisbee, Frisbie, Frisby Family Genealogy, By Olin E Frisbee; Author: Frisbee, Olin E. (Olin Eli)"
+    },
+    {
+     "title": "1950 United States Federal Census",
+     "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+    }
+   ],
+   "context": {
+    "summary": "Barbara Frisbie was born in Stanford, Kentucky, in 1940, one of Dr. Howard and Pauline Frisbie's five children. The 1950 census found her in the family's Stanford household. She grew up as the daughter of the town doctor, at a time when small Kentucky towns were losing their physicians.",
+    "documented": [],
+    "topics": [
+     "stanford-ky",
+     "ky-rural-medicine"
+    ]
+   }
   },
   "I282545133330": {
    "id": "I282545133330",
@@ -1467,8 +1542,100 @@
   "I282547342625": {
    "id": "I282547342625",
    "sex": "M",
-   "name": "Living Frisbie",
-   "living": true
+   "name": "James Frisbie",
+   "surname": "Frisbie",
+   "living": false,
+   "birth": {
+    "date": "abt 1936",
+    "place": "Kentucky"
+   },
+   "death": null,
+   "birthYear": 1936,
+   "deathYear": null,
+   "events": [
+    {
+     "type": "Birth",
+     "date": "abt 1936",
+     "place": "Kentucky",
+     "detail": "",
+     "year": 1936,
+     "notes": [],
+     "sources": [
+      {
+       "title": "1950 United States Federal Census",
+       "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+      }
+     ]
+    },
+    {
+     "type": "Birth",
+     "date": "",
+     "place": "Lexington, Fayette, Kentucky, USA",
+     "detail": "",
+     "year": null,
+     "notes": [],
+     "sources": []
+    },
+    {
+     "type": "Birth",
+     "date": "",
+     "place": "Stanford, Lincoln, Kentucky, USA",
+     "detail": "",
+     "year": null,
+     "notes": [],
+     "sources": []
+    },
+    {
+     "type": "Residence",
+     "date": "1950",
+     "place": "Stanford, Lincoln, Kentucky, USA",
+     "detail": "",
+     "year": 1950,
+     "notes": [],
+     "sources": [
+      {
+       "title": "1950 United States Federal Census",
+       "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+      }
+     ]
+    }
+   ],
+   "notes": [],
+   "occupation": "",
+   "media": [
+    {
+     "title": "ss.Dewey.3",
+     "url": ""
+    },
+    {
+     "title": "Jim Bio",
+     "url": ""
+    }
+   ],
+   "sources": [
+    {
+     "title": "U.S., Family History Books",
+     "page": "The Frisbee, Frisbie, Frisby Family Genealogy, By Olin E Frisbee; Author: Frisbee, Olin E. (Olin Eli)"
+    },
+    {
+     "title": "1950 United States Federal Census",
+     "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+    }
+   ],
+   "context": {
+    "summary": "James Howard Frisbie, Howard and Pauline's son, was born in Kentucky around 1936 and grew up in Stanford, where his father practiced medicine. He later wrote down family memory: a story based on one of his father's patients is saved in the family's Ancestry tree.",
+    "documented": [
+     {
+      "title": "A story about his father's practice",
+      "text": "The family's Ancestry tree holds a story file ('ss.Dewey.3') described as written by James Frisbie and based on a patient his father Howard treated. Once the file is added to the site, it will appear under Howard's Stories tab.",
+      "sources": []
+     }
+    ],
+    "topics": [
+     "stanford-ky",
+     "ky-rural-medicine"
+    ]
+   }
   },
   "I282620959189": {
    "id": "I282620959189",

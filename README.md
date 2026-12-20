@@ -27,6 +27,9 @@ snapshot of it: when the tree changes, re-export it and refresh the site.
 **Privacy:** anyone who may be living (no death record and born within the last
 100 years, or no dates at all) appears only as "Living [Surname]", with no dates,
 places, notes, sources or photos. This happens automatically in the converter.
+If someone has died but Ancestry has no death date for them yet, add their ID to
+`knownDeceased` in `data/site.json`. Barbara and James Howard Frisbie are listed
+there now. Adding their death dates on Ancestry is the lasting fix.
 
 ## Files
 
@@ -51,7 +54,7 @@ full details on living relatives.
 2. Unzip it if needed, then run this from the repository folder (Python 3, no extra packages):
    ```bash
    python3 scripts/gedcom_to_json.py "path/to/Frisbie Family Tree.ged" data/family.json \
-       --context data/context.json --media data/media.json
+       --context data/context.json --media data/media.json --site data/site.json
    ```
 3. Commit and push `data/family.json`. GitHub Pages updates within a minute or two.
 

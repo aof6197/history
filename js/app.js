@@ -17,7 +17,7 @@
   const children = id => spouseFams(id).flatMap(f => f.children);
   const siblings = id => { const f = famOfChild[id]; return f ? f.children.filter(c => c !== id) : []; };
   const spouses = id => spouseFams(id).map(f => ({ id: f.husband === id ? f.wife : f.husband, fam: f })).filter(s => s.id);
-  const years = p => p.living ? "Living" : `${p.birthYear ?? "?"} – ${p.deathYear ?? (p.death ? "?" : "")}`.replace(/ – $/, "");
+  const years = p => p.living ? "Living" : `${p.birthYear ?? "?"} – ${p.deathYear ?? "?"}`;
   const short = (s, n = 26) => s.length > n ? s.slice(0, n - 1) + "…" : s;
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = u => /^(https?:)?\/\//.test(u) || /^[\w./ -]+$/.test(u) ? u : "#";

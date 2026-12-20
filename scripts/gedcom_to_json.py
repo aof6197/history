@@ -7,6 +7,8 @@ Usage:
 
 --context  historical research (topics, eras, per-person context)
 --media    your photos and stories (see README), keyed by person ID
+--site     data/site.json; its "knownDeceased" list marks people who have died
+           but have no death record yet, so they are not hidden as living
 
 People who may still be living (no death record and born within the last
 100 years, or no dates at all) are reduced to "Living <Surname>" with no
@@ -113,7 +115,11 @@ def main():
         if name in args:
             i = args.index(name); v = args[i + 1]; del args[i:i + 2]; return v
         return None
-    ctx_path, media_path = opt("--context"), opt("--media")
+    ctx_path, media_path, site_path = opt("--context"), opt("--media"), opt("--site")
+    known_dead = set()
+    if site_path:
+        with open(site_path, encoding="utf-8") as f:
+            known_dead = {x.strip("@") for x in json.load(f).get("knownDeceased", [])}
     ged, out = args[0], args[1]
     recs = parse(ged)
     this_year = datetime.date.today().year
@@ -128,7 +134,7 @@ def main():
         b = next((e for e in evs if e["type"] == "Birth"), None)
         d = next((e for e in evs if e["type"] in ("Death", "Burial")), None)
         by = b["year"] if b else None
-        living = d is None and (by is None or this_year - by < LIVING_YEARS)
+        living = d is None and (by is None or this_year - by < LIVING_YEARS) and rid.strip("@") not in known_dead
         p = {"id": rid.strip("@"), "sex": (kid(r, "SEX") or {}).get("val", "U")}
         if living:
             p.update({"name": f"Living {surname}".strip(), "living": True})
