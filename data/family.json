@@ -1653,16 +1653,19 @@
   "I282547342625": {
    "id": "I282547342625",
    "sex": "M",
-   "name": "James Frisbie",
+   "name": "James Howard \"Jim\" Frisbie",
    "surname": "Frisbie",
    "living": false,
    "birth": {
     "date": "abt 1936",
     "place": "Kentucky"
    },
-   "death": null,
+   "death": {
+    "date": "4 Nov 2026",
+    "place": ""
+   },
    "birthYear": 1936,
-   "deathYear": null,
+   "deathYear": 2026,
    "events": [
     {
      "type": "Birth",
@@ -1675,6 +1678,35 @@
       {
        "title": "1950 United States Federal Census",
        "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+      }
+     ]
+    },
+    {
+     "type": "Residence",
+     "date": "1950",
+     "place": "Stanford, Lincoln, Kentucky, USA",
+     "detail": "",
+     "year": 1950,
+     "notes": [],
+     "sources": [
+      {
+       "title": "1950 United States Federal Census",
+       "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+      }
+     ]
+    },
+    {
+     "type": "Death",
+     "date": "4 Nov 2026",
+     "place": "",
+     "detail": "",
+     "year": 2026,
+     "notes": [],
+     "sources": [
+      {
+       "title": "Family information (provided by the site owner, December 2026)",
+       "publisher": "",
+       "url": ""
       }
      ]
     },
@@ -1695,20 +1727,6 @@
      "year": null,
      "notes": [],
      "sources": []
-    },
-    {
-     "type": "Residence",
-     "date": "1950",
-     "place": "Stanford, Lincoln, Kentucky, USA",
-     "detail": "",
-     "year": 1950,
-     "notes": [],
-     "sources": [
-      {
-       "title": "1950 United States Federal Census",
-       "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
-      }
-     ]
     }
    ],
    "notes": [],
@@ -1731,10 +1749,14 @@
     {
      "title": "1950 United States Federal Census",
      "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Stanford, Lincoln, Kentucky; Roll: 4339; Page: 6; Enumeration District: 69-3"
+    },
+    {
+     "title": "Family information (provided by the site owner, December 2026)",
+     "page": ""
     }
    ],
    "context": {
-    "summary": "James Howard Frisbie, Howard and Pauline's son, was born in Kentucky around 1936 and grew up in Stanford, where his father practiced medicine. He later wrote down family memory: a story based on one of his father's patients is saved in the family's Ancestry tree.",
+    "summary": "James Howard 'Jim' Frisbie, Howard and Pauline's son, was born in Kentucky around 1936 and grew up in Stanford, where his father practiced medicine. He helped preserve family memory: a story he wrote, based on one of his father's patients, is saved in the family's Ancestry tree. He died on 4 November 2026.",
     "documented": [
      {
       "title": "A story about his father's practice",

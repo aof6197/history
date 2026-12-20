@@ -7,7 +7,7 @@
   "I282547342625",
   "I282547342054"
  ],
- "_knownDeceased_note": "People who have died but have no death record on Ancestry yet: Barbara Frisbie Malinsky (I282545133262), James Howard Frisbie (I282547342625) and Charles Malinsky (I282547342054). Remove them once their deaths are entered on Ancestry.",
+ "_knownDeceased_note": "People who have died but have no death record on Ancestry yet: Barbara Frisbie Malinsky (I282545133262), James Howard \"Jim\" Frisbie (I282547342625, died 4 Nov 2026) and Charles Malinsky (I282547342054). Remove them once their deaths are entered on Ancestry.",
  "corrections": {
   "I282545133262": {
    "name": "Barbara Frisbie Malinsky",
@@ -31,6 +31,18 @@
     "title": "Obituary of Barbara \"Barb\" Malinsky (2024)",
     "publisher": "Bruch-Hansen Funeral Home, Kenosha, Wisconsin",
     "url": "https://www.bruch-hansenfuneralhome.com/obituaries/barbara-malinsky"
+   }
+  },
+  "I282547342625": {
+   "name": "James Howard \"Jim\" Frisbie",
+   "death": {
+    "date": "4 Nov 2026",
+    "place": ""
+   },
+   "source": {
+    "title": "Family information (provided by the site owner, December 2026)",
+    "publisher": "",
+    "url": ""
    }
   }
  },
