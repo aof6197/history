@@ -92,8 +92,10 @@ records are kept, and the person's "Their times" tab notes the difference.
 Keep images under about 1 MB each (2000 px on the long side is plenty). Shrink audio before
 adding it, since GitHub rejects files over 100 MB. Spoken-word quality is plenty:
 `ffmpeg -i in.m4a -ac 1 -ar 22050 -c:a aac -b:a 48k -movflags +faststart out.m4a`.
-To list a recording under a second person, add a copy of the entry under that person
-with `"alsoAbout": "<main person's ID>"`. It then appears once in the Archive.
+File each recording under the person speaking, and give it a `"speakers"` line naming
+everyone heard on it. If the speaker isn't in the tree or is living, file it under the
+person it's mainly about. To list it under another person too, add a copy of the entry
+under that person with `"alsoAbout": "<speaker's page ID>"`. It then appears once in the Archive.
 
 ## Adding or correcting historical context
 

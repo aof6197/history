@@ -27,7 +27,8 @@
     "caption": "A family-history conversation with Jim.",
     "date": "January 2025",
     "duration": 2631,
-    "credit": "Recorded family-history call, January 2025. Interviewer: Douglas William Frisbie (Jim's brother).",
+    "credit": "Recorded family-history call, January 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
     "alsoAbout": "I282547342625"
    },
    {
@@ -37,7 +38,9 @@
     "caption": "Jim on running Stanford's recreation center. This call also covers abortion in his father's time, as the recording's original title says.",
     "date": "April 2025",
     "duration": 2968,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282547342625"
    },
    {
     "type": "audio",
@@ -46,7 +49,9 @@
     "caption": "How Howard and Pauline came to Stanford, Kentucky.",
     "date": "April 2025",
     "duration": 2021,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282547342625"
    },
    {
     "type": "audio",
@@ -55,7 +60,9 @@
     "caption": "More of Jim's memories of growing up in Stanford.",
     "date": "March 2024",
     "duration": 3985,
-    "credit": "Recorded family-history call, March 2024. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, March 2024.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282547342625"
    },
    {
     "type": "audio",
@@ -64,7 +71,9 @@
     "caption": "Jim on running Stanford's recreation park.",
     "date": "March 2024",
     "duration": 1634,
-    "credit": "Recorded family-history call, March 2024. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, March 2024.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282547342625"
    },
    {
     "type": "audio",
@@ -73,7 +82,8 @@
     "caption": "Dick Frisbie remembers Stanford people: Abe Burnswiege and the Warren sisters.",
     "date": "April 2025",
     "duration": 771,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Dick Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
    },
    {
     "type": "audio",
@@ -82,7 +92,8 @@
     "caption": "Jim's summer internship alongside his father.",
     "date": "April 2025",
     "duration": 829,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother).",
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
     "alsoAbout": "I282547342625"
    },
    {
@@ -92,7 +103,8 @@
     "caption": "Dr. Samuel Matheny, who credited Howard with setting him on the path to medicine, remembers the Frisbies.",
     "date": "May 2025",
     "duration": 1081,
-    "credit": "Recorded family-history call, May 2025. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, May 2025.",
+    "speakers": "Dr. Samuel Matheny and Douglas William Frisbie (Jim's brother, asking the questions)"
    }
   ],
   "I282545117099": [
@@ -109,8 +121,9 @@
     "caption": "How Howard and Pauline came to Stanford, Kentucky.",
     "date": "April 2025",
     "duration": 2021,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother).",
-    "alsoAbout": "I282545123542"
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282547342625"
    }
   ],
   "I282547342625": [
@@ -127,7 +140,8 @@
     "caption": "A short introduction to the series of recorded family-history calls with Jim.",
     "date": "2025",
     "duration": 143,
-    "credit": "Recorded family-history call, 2025. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
    },
    {
     "type": "audio",
@@ -136,7 +150,8 @@
     "caption": "A family-history conversation with Jim.",
     "date": "January 2025",
     "duration": 2631,
-    "credit": "Recorded family-history call, January 2025. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, January 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
    },
    {
     "type": "audio",
@@ -145,8 +160,18 @@
     "caption": "Jim on running Stanford's recreation center. This call also covers abortion in his father's time, as the recording's original title says.",
     "date": "April 2025",
     "duration": 2968,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother).",
-    "alsoAbout": "I282545123542"
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
+   },
+   {
+    "type": "audio",
+    "title": "Call with Jim Frisbie: how they got to Stanford",
+    "file": "media/audio/04-call-with-jim-how-they-got-to-stanford.m4a",
+    "caption": "How Howard and Pauline came to Stanford, Kentucky.",
+    "date": "April 2025",
+    "duration": 2021,
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
    },
    {
     "type": "audio",
@@ -155,8 +180,8 @@
     "caption": "More of Jim's memories of growing up in Stanford.",
     "date": "March 2024",
     "duration": 3985,
-    "credit": "Recorded family-history call, March 2024. Interviewer: Douglas William Frisbie (Jim's brother).",
-    "alsoAbout": "I282545123542"
+    "credit": "Recorded family-history call, March 2024.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
    },
    {
     "type": "audio",
@@ -165,8 +190,8 @@
     "caption": "Jim on running Stanford's recreation park.",
     "date": "March 2024",
     "duration": 1634,
-    "credit": "Recorded family-history call, March 2024. Interviewer: Douglas William Frisbie (Jim's brother).",
-    "alsoAbout": "I282545123542"
+    "credit": "Recorded family-history call, March 2024.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
    },
    {
     "type": "audio",
@@ -175,7 +200,8 @@
     "caption": "Jim's summer internship alongside his father.",
     "date": "April 2025",
     "duration": 829,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
    },
    {
     "type": "audio",
@@ -184,8 +210,8 @@
     "caption": "Jim on his great-grandfather, the Civil War soldier and miller Isaac Ichabod Frisbie.",
     "date": "April 2025",
     "duration": 2028,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother).",
-    "alsoAbout": "I282545129001"
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie, Dick Frisbie (who joins partway) and Douglas William Frisbie (Jim's brother, asking the questions)"
    }
   ],
   "I282545129001": [
@@ -202,7 +228,9 @@
     "caption": "Jim on his great-grandfather, the Civil War soldier and miller Isaac Ichabod Frisbie.",
     "date": "April 2025",
     "duration": 2028,
-    "credit": "Recorded family-history call, April 2025. Interviewer: Douglas William Frisbie (Jim's brother)."
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie, Dick Frisbie (who joins partway) and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282547342625"
    }
   ],
   "I282643416297": [
