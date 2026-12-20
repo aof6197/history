@@ -116,13 +116,14 @@ def main():
             i = args.index(name); v = args[i + 1]; del args[i:i + 2]; return v
         return None
     ctx_path, media_path, site_path = opt("--context"), opt("--media"), opt("--site")
-    known_dead, corrections, fam_corr = set(), {}, {}
+    known_dead, corrections, fam_corr, show_living = set(), {}, {}, {}
     if site_path:
         with open(site_path, encoding="utf-8") as f:
             sitecfg = json.load(f)
         known_dead = {x.strip("@") for x in sitecfg.get("knownDeceased", [])}
         corrections = sitecfg.get("corrections", {})
         fam_corr = sitecfg.get("familyCorrections", {})
+        show_living = sitecfg.get("showLiving", {})
     ged, out = args[0], args[1]
     recs = parse(ged)
     this_year = datetime.date.today().year
@@ -139,7 +140,13 @@ def main():
         by = b["year"] if b else None
         living = d is None and (by is None or this_year - by < LIVING_YEARS) and rid.strip("@") not in known_dead
         p = {"id": rid.strip("@"), "sex": (kid(r, "SEX") or {}).get("val", "U")}
-        if living:
+        if living and p["id"] in show_living:
+            # a living relative the family has agreed to name (data/site.json "showLiving")
+            sl = show_living[p["id"]]
+            p.update({"name": sl.get("name", name), "surname": surname, "living": True, "shown": True})
+            if sl.get("showBirth") and b:
+                p.update({"birthYear": by, "birth": {"date": str(by), "place": b["place"]}})
+        elif living:
             p.update({"name": f"Living {surname}".strip(), "living": True})
         else:
             p.update({"name": name, "surname": surname, "living": False,
@@ -204,7 +211,7 @@ def main():
         with open(media_path, encoding="utf-8") as f:
             med = json.load(f)
         for pid, items in med.get("people", {}).items():
-            if pid in people and not people[pid]["living"]:
+            if pid in people and (not people[pid]["living"] or people[pid].get("shown")):
                 people[pid]["stories"] = items
         data["archive"] = med.get("_archive", [])
     with open(out, "w", encoding="utf-8") as f:

@@ -17,7 +17,7 @@
   const children = id => spouseFams(id).flatMap(f => f.children);
   const siblings = id => { const f = famOfChild[id]; return f ? f.children.filter(c => c !== id) : []; };
   const spouses = id => spouseFams(id).map(f => ({ id: f.husband === id ? f.wife : f.husband, fam: f })).filter(s => s.id);
-  const years = p => p.living ? "Living" : `${p.birthYear ?? "?"} – ${p.deathYear ?? "?"}`;
+  const years = p => p.living ? (p.shown && p.birthYear ? `b. ${p.birthYear} · Living` : "Living") : `${p.birthYear ?? "?"} – ${p.deathYear ?? "?"}`;
   const mins = sec => { const m = Math.round(sec / 60); return m >= 60 ? `${Math.floor(m / 60)} hr ${m % 60} min` : `${m} min`; };
   const short = (s, n = 26) => s.length > n ? s.slice(0, n - 1) + "…" : s;
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -103,7 +103,7 @@
     g.filter(d => { const p = P[d.id]; return p.context || (p.stories && p.stories.length); })
       .append("circle").attr("class", "dot").attr("cx", W - 14).attr("cy", 14).attr("r", 4)
       .append("title").text("Has stories or historical context");
-    g.append("title").text(d => P[d.id].living ? "Living relative" : `${P[d.id].name}\n${years(P[d.id])}`);
+    g.append("title").text(d => P[d.id].living && !P[d.id].shown ? "Living relative" : `${P[d.id].name}\n${years(P[d.id])}`);
     const xs = nodes.map(n => n.x), ys = nodes.map(n => n.y);
     bbox = [d3.min(xs) - W / 2, d3.min(ys) - H / 2 - 24, d3.max(xs) + W / 2, d3.max(ys) + H / 2];
     centerPos = [0, 0];
@@ -225,6 +225,12 @@
   function renderPanel() {
     const p = P[focus];
     const el = d3.select("#panel-body");
+    if (p.living && p.shown) {
+      el.html(`<h2 class="p-name">${esc(p.name)}</h2><p class="p-dates">Living relative${p.birth ? ` · born ${esc(p.birth.date)}${p.birth.place ? ", " + esc(p.birth.place) : ""}` : ""}</p>
+        <p class="muted">For living family members this site shows only a name, birth year and any recordings they took part in.</p>
+        ${familyHtml(p)}${(p.stories || []).length ? storiesHtml(p, p.stories) : ""}<p class="pid">Person ID ${esc(p.id)} (use this in data/media.json)</p>`);
+      return bindLinks();
+    }
     if (p.living) {
       el.html(`<h2 class="p-name">${esc(p.name)}</h2><p class="p-dates">Living relative</p>
         <p class="muted">Details for living family members aren't published on this site. Their place in the tree is shown so relationships stay clear.</p>
@@ -319,7 +325,7 @@
     const audio = stories.filter(s => s.type === "audio" && s.file);
     const other = stories.filter(s => !(s.type === "photo" && s.file) && !(s.type === "audio" && s.file));
     return (photos.length ? `<div class="gallery">${photos.map(s => `<figure><img src="${esc(safeUrl(s.file))}" alt="${esc(s.title || s.caption || p.name)}" loading="lazy"><figcaption>${esc(s.caption || s.title || "")}</figcaption></figure>`).join("")}</div>` : "") +
-      (audio.length ? `<h3>Recordings</h3>` + audio.map(s => `<div class="card"><h4>${esc(s.title)}</h4><div class="yrs">${s.date ? esc(s.date) : ""}${s.duration ? " · " + mins(s.duration) : ""}</div>${s.caption ? `<p>${esc(s.caption)}</p>` : ""}<audio controls preload="none" src="${esc(safeUrl(s.file))}"></audio>${s.speakers ? `<p class="credit"><strong>Speakers:</strong> ${esc(s.speakers)}</p>` : ""}${s.credit ? `<p class="credit">${esc(s.credit)}</p>` : ""}${s.alsoAbout && P[s.alsoAbout] ? `<p class="credit">Filed under <button class="plink" data-id="${esc(s.alsoAbout)}">${esc(P[s.alsoAbout].name)}</button>, the speaker</p>` : ""}</div>`).join("") + (other.length ? "<h3>Writings & documents</h3>" : "") : "") +
+      (audio.length ? `<h3>Recordings</h3>` + audio.map(s => `<div class="card"><h4>${esc(s.title)}</h4><div class="yrs">${s.date ? esc(s.date) : ""}${s.duration ? " · " + mins(s.duration) : ""}</div>${s.caption ? `<p>${esc(s.caption)}</p>` : ""}<audio controls preload="none" src="${esc(safeUrl(s.file))}"></audio>${s.speakers ? `<p class="credit"><strong>Speakers:</strong> ${esc(s.speakers)}</p>` : ""}${s.credit ? `<p class="credit">${esc(s.credit)}</p>` : ""}${s.alsoAbout && P[s.alsoAbout] ? `<p class="credit">Main entry on <button class="plink" data-id="${esc(s.alsoAbout)}">${esc(P[s.alsoAbout].name)}</button>'s page</p>` : ""}</div>`).join("") + (other.length ? "<h3>Writings & documents</h3>" : "") : "") +
       other.map(s => `<div class="card"><h4>${esc(s.title || "Story")}</h4>
         ${s.caption ? `<p>${esc(s.caption)}</p>` : ""}
         ${s.text ? (s.text.length > 700 ? (() => { const cut = s.text.lastIndexOf(" ", 600); return `<div class="story-text">${esc(s.text.slice(0, cut))}</div><details class="story"><summary>Continue reading</summary><div class="story-text">${esc(s.text.slice(cut))}</div></details>`; })() : `<div class="story-text">${esc(s.text)}</div>`) : ""}

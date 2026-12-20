@@ -66,5 +66,12 @@
     "place": "Stanford, Kentucky, USA"
    }
   }
- }
+ },
+ "showLiving": {
+  "I282545133330": {
+   "name": "Richard (Dick) Frisbie",
+   "showBirth": true
+  }
+ },
+ "_showLiving_note": "Living relatives named on the site at the family's request. Only the name, birth year and place, and the recordings they took part in are shown."
 }

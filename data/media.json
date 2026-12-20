@@ -77,13 +77,14 @@
    },
    {
     "type": "audio",
-    "title": "Call with Dick Frisbie: Abe Burnswiege and the Warren sisters",
+    "title": "Call with Richard (Dick) Frisbie: Abe Burnswiege and the Warren sisters",
     "file": "media/audio/08-call-with-dick-frisbie-abe-burnswiege-and-warren-sisters.m4a",
-    "caption": "Dick Frisbie remembers Stanford people: Abe Burnswiege and the Warren sisters.",
+    "caption": "Richard (Dick) Frisbie remembers Stanford people: Abe Burnswiege, who drove their father on wartime house calls, and the Warren sisters, whose land went to the new hospital.",
     "date": "April 2025",
     "duration": 771,
     "credit": "Recorded family-history call, April 2025.",
-    "speakers": "Dick Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
+    "speakers": "Richard (Dick) Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282545133330"
    },
    {
     "type": "audio",
@@ -100,7 +101,7 @@
     "type": "audio",
     "title": "Call with Dr. Samuel Matheny",
     "file": "media/audio/11-call-with-dr-samuel-matheny.m4a",
-    "caption": "Dr. Samuel Matheny, who credited Howard with setting him on the path to medicine, remembers the Frisbies.",
+    "caption": "Dr. Samuel Matheny, who credited Howard with setting him on the path to medicine, remembers Howard's practice and community work, Pauline, and Pauline's mother Lula and her prairie stories.",
     "date": "May 2025",
     "duration": 1081,
     "credit": "Recorded family-history call, May 2025.",
@@ -124,6 +125,17 @@
     "credit": "Recorded family-history call, April 2025.",
     "speakers": "Jim Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)",
     "alsoAbout": "I282547342625"
+   },
+   {
+    "type": "audio",
+    "title": "Call with Dr. Samuel Matheny",
+    "file": "media/audio/11-call-with-dr-samuel-matheny.m4a",
+    "caption": "Dr. Samuel Matheny, who credited Howard with setting him on the path to medicine, remembers Howard's practice and community work, Pauline, and Pauline's mother Lula and her prairie stories.",
+    "date": "May 2025",
+    "duration": 1081,
+    "credit": "Recorded family-history call, May 2025.",
+    "speakers": "Dr. Samuel Matheny and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282545123542"
    }
   ],
   "I282547342625": [
@@ -211,7 +223,7 @@
     "date": "April 2025",
     "duration": 2028,
     "credit": "Recorded family-history call, April 2025.",
-    "speakers": "Jim Frisbie, Dick Frisbie (who joins partway) and Douglas William Frisbie (Jim's brother, asking the questions)"
+    "speakers": "Jim Frisbie, Richard (Dick) Frisbie (who joins partway) and Douglas William Frisbie (Jim's brother, asking the questions)"
    }
   ],
   "I282545129001": [
@@ -229,7 +241,7 @@
     "date": "April 2025",
     "duration": 2028,
     "credit": "Recorded family-history call, April 2025.",
-    "speakers": "Jim Frisbie, Dick Frisbie (who joins partway) and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "speakers": "Jim Frisbie, Richard (Dick) Frisbie (who joins partway) and Douglas William Frisbie (Jim's brother, asking the questions)",
     "alsoAbout": "I282547342625"
    }
   ],
@@ -239,6 +251,57 @@
     "title": "National Register of Historic Places nomination: Edward Frisbie Homestead",
     "file": "media/edward/edward-frisbie-homestead-national-register-nomination.pdf",
     "caption": "U.S. Department of the Interior nomination form for the c. 1790 Frisbie house at 240 Stony Creek Road, Branford, built by a later Edward Frisbie. It includes a history of the Frisbies of Stony Creek."
+   }
+  ],
+  "I282545133330": [
+   {
+    "type": "audio",
+    "title": "Call with Richard (Dick) Frisbie: Abe Burnswiege and the Warren sisters",
+    "file": "media/audio/08-call-with-dick-frisbie-abe-burnswiege-and-warren-sisters.m4a",
+    "caption": "Richard (Dick) Frisbie remembers Stanford people: Abe Burnswiege, who drove their father on wartime house calls, and the Warren sisters, whose land went to the new hospital.",
+    "date": "April 2025",
+    "duration": 771,
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Richard (Dick) Frisbie and Douglas William Frisbie (Jim's brother, asking the questions)"
+   }
+  ],
+  "I282545128468": [
+   {
+    "type": "audio",
+    "title": "Call with Jim Frisbie: about his great-grandfather",
+    "file": "media/audio/10-call-with-jim-great-grandfather-ichabod.m4a",
+    "caption": "Jim on his great-grandfather, the Civil War soldier and miller Isaac Ichabod Frisbie.",
+    "date": "April 2025",
+    "duration": 2028,
+    "credit": "Recorded family-history call, April 2025.",
+    "speakers": "Jim Frisbie, Richard (Dick) Frisbie (who joins partway) and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282547342625"
+   }
+  ],
+  "I282545133457": [
+   {
+    "type": "audio",
+    "title": "Call with Dr. Samuel Matheny",
+    "file": "media/audio/11-call-with-dr-samuel-matheny.m4a",
+    "caption": "Dr. Samuel Matheny, who credited Howard with setting him on the path to medicine, remembers Howard's practice and community work, Pauline, and Pauline's mother Lula and her prairie stories.",
+    "date": "May 2025",
+    "duration": 1081,
+    "credit": "Recorded family-history call, May 2025.",
+    "speakers": "Dr. Samuel Matheny and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282545123542"
+   }
+  ],
+  "I282545133195": [
+   {
+    "type": "audio",
+    "title": "Call with Dr. Samuel Matheny",
+    "file": "media/audio/11-call-with-dr-samuel-matheny.m4a",
+    "caption": "Dr. Samuel Matheny, who credited Howard with setting him on the path to medicine, remembers Howard's practice and community work, Pauline, and Pauline's mother Lula and her prairie stories.",
+    "date": "May 2025",
+    "duration": 1081,
+    "credit": "Recorded family-history call, May 2025.",
+    "speakers": "Dr. Samuel Matheny and Douglas William Frisbie (Jim's brother, asking the questions)",
+    "alsoAbout": "I282545123542"
    }
   ]
  },
