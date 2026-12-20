@@ -56,6 +56,9 @@
     "publisher": "",
     "url": ""
    }
+  },
+  "I282643416297": {
+   "name": "Edward F. Frisbye Sr."
   }
  },
  "_corrections_note": "Facts taken from outside sources and not yet entered on Ancestry. Each one names its source. Remove an entry once Ancestry has the fact.",
@@ -73,5 +76,6 @@
    "showBirth": true
   }
  },
- "_showLiving_note": "Living relatives named on the site at the family's request. Only the name, birth year and place, and the recordings they took part in are shown."
+ "_showLiving_note": "Living relatives named on the site at the family's request. Only the name, birth year and place, and the recordings they took part in are shown.",
+ "_corrections_note_edward": "Display name for Edward without the '#1' and heart that appear in his Ancestry name."
 }
