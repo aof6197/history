@@ -1,8 +1,8 @@
 /* Frisbie Family History — interactive tree + timeline (D3 v7). */
 (async function () {
   const [data, site] = await Promise.all([
-    d3.json("data/family.json"),
-    d3.json("data/site.json").catch(() => ({}))
+    d3.json("data/family.json", { cache: "no-cache" }),
+    d3.json("data/site.json", { cache: "no-cache" }).catch(() => ({}))
   ]);
   const P = data.people, F = data.families, TOPICS = data.topics || {}, ERAS = data.eras || [];
 
