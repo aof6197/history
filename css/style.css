@@ -145,3 +145,5 @@ dl.facts dd { margin: 0; }
 .arch-item .who { font-size: 13px; }
 .credit { font-size: 12px; color: var(--ink-3); margin-top: 6px; }
 details.story summary { cursor: pointer; color: var(--accent); font-size: 13px; margin-top: 4px; }
+
+audio { width: 100%; margin: 6px 0 2px; }

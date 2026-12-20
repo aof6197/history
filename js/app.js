@@ -18,6 +18,7 @@
   const siblings = id => { const f = famOfChild[id]; return f ? f.children.filter(c => c !== id) : []; };
   const spouses = id => spouseFams(id).map(f => ({ id: f.husband === id ? f.wife : f.husband, fam: f })).filter(s => s.id);
   const years = p => p.living ? "Living" : `${p.birthYear ?? "?"} – ${p.deathYear ?? "?"}`;
+  const mins = sec => { const m = Math.round(sec / 60); return m >= 60 ? `${Math.floor(m / 60)} hr ${m % 60} min` : `${m} min`; };
   const short = (s, n = 26) => s.length > n ? s.slice(0, n - 1) + "…" : s;
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = u => /^(https?:)?\/\//.test(u) || /^[\w./ -]+$/.test(u) ? u : "#";
@@ -186,13 +187,13 @@
   let archFilter = "all";
   function archiveItems() {
     const items = [];
-    Object.values(P).forEach(p => (p.stories || []).forEach(st => items.push({ ...st, pid: p.id })));
+    Object.values(P).forEach(p => (p.stories || []).forEach(st => { if (!st.alsoAbout) items.push({ ...st, pid: p.id }); }));
     (data.archive || []).forEach(st => items.push({ ...st, pid: st.person || null }));
     return items;
   }
   function drawArchive() {
     const items = archiveItems();
-    const kinds = [["all", "Everything"], ["photo", "Photos"], ["document", "Documents"], ["story", "Stories"]];
+    const kinds = [["all", "Everything"], ["audio", "Audio"], ["photo", "Photos"], ["document", "Documents"], ["story", "Stories"]];
     const shown = items.filter(i => archFilter === "all" || i.type === archFilter)
       .sort((a, b) => ((P[a.pid]?.birthYear) || 9999) - ((P[b.pid]?.birthYear) || 9999));
     const el = d3.select("#archive");
@@ -201,10 +202,11 @@
       <div class="filters">${kinds.map(([k, l]) => `<button data-k="${k}" aria-pressed="${k === archFilter}">${l} (${k === "all" ? items.length : items.filter(i => i.type === k).length})</button>`).join("")}</div>
       <div class="arch-grid">${shown.map((it, n) => `<div class="arch-item">
         ${it.type === "photo" && it.file ? `<img src="${esc(safeUrl(it.file))}" alt="${esc(it.title)}" loading="lazy" data-n="${n}">` : ""}
-        <span class="kind">${esc(it.type)}</span><h4>${esc(it.title)}</h4>
+        <span class="kind">${esc(it.type)}${it.duration ? " · " + mins(it.duration) : ""}${it.date ? " · " + esc(it.date) : ""}</span><h4>${esc(it.title)}</h4>
+        ${it.type === "audio" && it.file ? `<audio controls preload="none" src="${esc(safeUrl(it.file))}"></audio>` : ""}
         ${it.caption ? `<p>${esc(it.caption)}</p>` : it.text ? `<p>${esc(short(it.text, 180))}</p>` : ""}
         ${it.pid && P[it.pid] ? `<div class="who">About: <button class="plink" data-id="${esc(it.pid)}" data-open="stories">${esc(P[it.pid].name)}</button></div>` : ""}
-        ${it.file && it.type !== "photo" ? `<a href="${esc(safeUrl(it.file))}" target="_blank" rel="noopener">Open ${esc(it.file.split(".").pop().toUpperCase())}</a>` : ""}
+        ${it.file && !["photo", "audio"].includes(it.type) ? `<a href="${esc(safeUrl(it.file))}" target="_blank" rel="noopener">Open ${esc(it.file.split(".").pop().toUpperCase())}</a>` : ""}
       </div>`).join("")}</div>`);
     el.selectAll(".filters button").on("click", function () { archFilter = this.dataset.k; drawArchive(); });
     el.selectAll(".plink").on("click", function () { tab = "stories"; view = "tree"; d3.selectAll(".views button").attr("aria-selected", function () { return this.dataset.view === view; }); setFocus(this.dataset.id); });
@@ -312,9 +314,10 @@
   function storiesHtml(p, stories) {
     if (!stories.length) return `<p class="muted">No photos or stories yet. Add files to the media/ folder and list them in data/media.json under ID ${esc(p.id)}. The README explains how.</p>`;
     const photos = stories.filter(s => s.type === "photo" && s.file);
-    const other = stories.filter(s => !(s.type === "photo" && s.file));
+    const audio = stories.filter(s => s.type === "audio" && s.file);
+    const other = stories.filter(s => !(s.type === "photo" && s.file) && !(s.type === "audio" && s.file));
     return (photos.length ? `<div class="gallery">${photos.map(s => `<figure><img src="${esc(safeUrl(s.file))}" alt="${esc(s.title || s.caption || p.name)}" loading="lazy"><figcaption>${esc(s.caption || s.title || "")}</figcaption></figure>`).join("")}</div>` : "") +
-      (photos.length ? photos.filter(s => s.caption).map(s => `<p class="credit">${esc(s.title)}: ${esc(s.caption)}</p>`).join("") : "") +
+      (audio.length ? `<h3>Recordings</h3>` + audio.map(s => `<div class="card"><h4>${esc(s.title)}</h4><div class="yrs">${s.date ? esc(s.date) : ""}${s.duration ? " · " + mins(s.duration) : ""}</div>${s.caption ? `<p>${esc(s.caption)}</p>` : ""}<audio controls preload="none" src="${esc(safeUrl(s.file))}"></audio>${s.alsoAbout && P[s.alsoAbout] ? `<p class="credit">Mainly about <button class="plink" data-id="${esc(s.alsoAbout)}">${esc(P[s.alsoAbout].name)}</button></p>` : ""}</div>`).join("") + (other.length ? "<h3>Writings & documents</h3>" : "") : "") +
       other.map(s => `<div class="card"><h4>${esc(s.title || "Story")}</h4>
         ${s.caption ? `<p>${esc(s.caption)}</p>` : ""}
         ${s.text ? (s.text.length > 700 ? (() => { const cut = s.text.lastIndexOf(" ", 600); return `<div class="story-text">${esc(s.text.slice(0, cut))}</div><details class="story"><summary>Continue reading</summary><div class="story-text">${esc(s.text.slice(cut))}</div></details>`; })() : `<div class="story-text">${esc(s.text)}</div>`) : ""}

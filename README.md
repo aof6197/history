@@ -77,7 +77,8 @@ To add them:
    "I282545123542": [
      {"type": "photo", "title": "Howard I Frisbie", "file": "media/howard/portrait.jpg", "caption": "About 1930"},
      {"type": "document", "title": "Story by James Frisbie", "file": "media/howard/ss-dewey-3.pdf"},
-     {"type": "story", "title": "What Grandma remembered", "text": "Type the story right here…"}
+     {"type": "story", "title": "What Grandma remembered", "text": "Type the story right here…"},
+     {"type": "audio", "title": "Call with Jim", "file": "media/audio/call.m4a", "date": "2025"}
    ]
    ```
 4. Items that aren't about one person go in the `_archive` list in `data/media.json`
@@ -88,7 +89,11 @@ To add them:
 addresses of living relatives. The site is public. Family accounts that disagree with
 records are kept, and the person's "Their times" tab notes the difference.
 
-Keep images under about 1 MB each (2000 px on the long side is plenty).
+Keep images under about 1 MB each (2000 px on the long side is plenty). Shrink audio before
+adding it, since GitHub rejects files over 100 MB. Spoken-word quality is plenty:
+`ffmpeg -i in.m4a -ac 1 -ar 22050 -c:a aac -b:a 48k -movflags +faststart out.m4a`.
+To list a recording under a second person, add a copy of the entry under that person
+with `"alsoAbout": "<main person's ID>"`. It then appears once in the Archive.
 
 ## Adding or correcting historical context
 
