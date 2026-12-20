@@ -3107,24 +3107,30 @@
    "surname": "Frisbye",
    "living": false,
    "birth": {
-    "date": "Nov 1620",
-    "place": "Branford, New Haven, Connecticut"
+    "date": "c. 1621",
+    "place": "Virginia Colony"
    },
    "death": {
     "date": "10 May 1690",
     "place": "Branford, New Haven, Connecticut"
    },
-   "birthYear": 1620,
+   "birthYear": 1621,
    "deathYear": 1690,
    "events": [
     {
      "type": "Birth",
-     "date": "Nov 1620",
-     "place": "Branford, New Haven, Connecticut",
+     "date": "c. 1621",
+     "place": "Virginia Colony",
      "detail": "",
-     "year": 1620,
+     "year": 1621,
      "notes": [],
-     "sources": []
+     "sources": [
+      {
+       "title": "Frisbie-Frisbee History (citing Nora G. Frisbie, Edward of Branford and His Descendants, vol. I)",
+       "publisher": "Frisbie-Frisbee Family Association of America",
+       "url": "https://fffaa.org/frisbie-frisbee-history/"
+      }
+     ]
     },
     {
      "type": "Death",
@@ -3148,10 +3154,14 @@
     {
      "title": "Edward Frisbie of Branford and his Descendants",
      "page": "Volume I\n\nby Nora Frisbie. 1984"
+    },
+    {
+     "title": "Frisbie-Frisbee History (citing Nora G. Frisbie, Edward of Branford and His Descendants, vol. I)",
+     "page": "https://fffaa.org/frisbie-frisbee-history/"
     }
    ],
    "context": {
-    "summary": "Edward Frisbie, often written Frisbye, is the family's earliest known American ancestor. He was among the families who founded Branford in 1644, and he stayed through the town's upheavals: its absorption into Connecticut and the 1667 departure of many neighbors to found Newark. He spent the rest of his life in Branford and died there in 1690.",
+    "summary": "Edward Frisbie, often written Frisbye, is the family's earliest known American ancestor. He is believed to have been born about 1621 in the Virginia Colony to Richard and Margaret (Emerson) Frisby, who took him back to Clerkenwell, London, by 1625. The family is believed to have sailed again for Boston on the Abigail, and Edward, still a boy, was the only one of them to survive. He was among the families who founded Branford in 1644, and he stayed through the town's upheavals: its absorption into Connecticut and the 1667 departure of many neighbors to found Newark. He spent the rest of his life in Branford and died there in 1690.",
     "documented": [
      {
       "title": "One of Branford's 1644 founders, and a signer in 1667",
@@ -3236,18 +3246,18 @@
       ]
      },
      {
-      "title": "His probable father, Richard Frisbie of Clerkenwell",
-      "text": "The association's account of Richard: he married Margaret Emerson in London on 30 November 1618, and their daughter Mary was born in 1619. They reached Jamestown on the ship Jonathan on 27 May 1620 as indentured servants of the Virginia Company. A 1624 muster lists Richard, age 34, as a servant at Elizabeth City, and the family was back in London by 1625. It suggests they emigrated again in 1634 on the Abigail to Boston, and likely died on the voyage or soon after. The source is Nora G. Frisbie's Edward of Branford and His Descendants, vol. I, pp. 862–870.",
+      "title": "His believed parents, Richard and Margaret (Emerson) Frisby",
+      "text": "The association's account: Richard Frisby married Margaret Emerson in London on 30 November 1618, and their daughter Mary was born in 1619. They reached Jamestown on the ship Jonathan on 27 May 1620 as indentured servants of the Virginia Company, and Edward is believed to have been born there about 1621. A 1624 muster lists Richard, age 34, as a servant at Elizabeth City, and the family was back in Clerkenwell, London, by 1625. Richard, Margaret, Edward and a baby are then believed to have sailed for Boston on the Abigail (the association suggests 1634). Only Edward survived the voyage or its aftermath, which fits the association's view that he was orphaned at about 14. No baptism or passenger record naming Edward has been found, so this remains the family's best-supported reconstruction rather than proof.",
       "sources": [
        {
         "title": "Frisbie-Frisbee History",
-        "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+        "publisher": "Frisbie-Frisbee Family Association of America",
         "url": "https://fffaa.org/frisbie-frisbee-history/"
        },
        {
-        "title": "Nora G. Frisbie, Edward of Branford and His Descendants, vol. I (1984), pp. 862–880",
-        "publisher": "FFFAA (order form on its Genealogy Resources page)",
-        "url": "https://fffaa.org/genealogy-resources/"
+        "title": "Nora G. Frisbie, Edward of Branford and His Descendants, vol. I, pp. 862–880",
+        "publisher": "Frisbie-Frisbee Family Association of America (cited on its history page)",
+        "url": "https://fffaa.org/frisbie-frisbee-history/"
        }
       ]
      },
@@ -3268,12 +3278,17 @@
       ]
      },
      {
-      "title": "Research note: birthplace",
-      "text": "The tree gives his birthplace as Branford in 1620, but Branford was not settled until 1644. Both the family's research and the FFFAA point to England, possibly London's Clerkenwell parish, by way of Virginia or Boston. That is worth correcting on Ancestry.",
+      "title": "Birthplace: Virginia Colony, about 1621",
+      "text": "This site gives Edward's birth as about 1621 in the Virginia Colony, following the association's account of his parents. The Ancestry tree still says November 1620 in Branford, which can't be right, since Branford wasn't settled until 1644. The 1926 Frisbee-Frisbie Genealogy gives about 1620 with parents unknown, so the Virginia birth is a well-supported belief, not a proven fact.",
       "sources": [
        {
         "title": "Frisbie-Frisbee History",
-        "publisher": "Frisbie-Frisbee Family Association of America (FFFAA)",
+        "publisher": "Frisbie-Frisbee Family Association of America",
+        "url": "https://fffaa.org/frisbie-frisbee-history/"
+       },
+       {
+        "title": "Nora G. Frisbie, Edward of Branford and His Descendants, vol. I, pp. 862–880",
+        "publisher": "Frisbie-Frisbee Family Association of America (cited on its history page)",
         "url": "https://fffaa.org/frisbie-frisbee-history/"
        }
       ]

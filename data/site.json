@@ -58,7 +58,16 @@
    }
   },
   "I282643416297": {
-   "name": "Edward F. Frisbye Sr."
+   "name": "Edward F. Frisbye Sr.",
+   "birth": {
+    "date": "c. 1621",
+    "place": "Virginia Colony"
+   },
+   "source": {
+    "title": "Frisbie-Frisbee History (citing Nora G. Frisbie, Edward of Branford and His Descendants, vol. I)",
+    "publisher": "Frisbie-Frisbee Family Association of America",
+    "url": "https://fffaa.org/frisbie-frisbee-history/"
+   }
   }
  },
  "_corrections_note": "Facts taken from outside sources and not yet entered on Ancestry. Each one names its source. Remove an entry once Ancestry has the fact.",
@@ -77,5 +86,5 @@
   }
  },
  "_showLiving_note": "Living relatives named on the site at the family's request. Only the name, birth year and place, and the recordings they took part in are shown.",
- "_corrections_note_edward": "Display name for Edward without the '#1' and heart that appear in his Ancestry name."
+ "_corrections_note_edward": "Edward's display name without the '#1' and heart, and his believed birth (about 1621, Virginia Colony) in place of the tree's 'Nov 1620, Branford'. Update Ancestry to match."
 }
