@@ -1,0 +1,407 @@
+{
+ "_about": "Historical context for the family site. 'people' is keyed by the GEDCOM person ID. Each person has a 'summary' (how their life fits its times), 'documented' items (things records say about this person specifically) and 'topics' (keys into the shared 'topics' list: what was happening around them). Every item carries its sources. Edit freely; re-run the converter afterwards.",
+ "topics": {
+  "branford-founding": {
+   "title": "Founding Branford (Totoket), 1644",
+   "years": [1638, 1665],
+   "place": "Branford, Connecticut",
+   "text": "New Haven's founders acquired the Totoket area from the Mattabesec people in 1638, paying in trade cloth and coats. A group of families from Wethersfield then settled it in 1644, and it was renamed Branford after Brentford in England. For its first two decades it belonged to the New Haven Colony, a strict Puritan colony with no royal charter, until the crown folded it into Connecticut in the mid-1660s.",
+   "sources": [
+    {"title": "History of Branford", "publisher": "Town of Branford", "url": "https://branford-ct.gov/History"},
+    {"title": "Town: Branford", "publisher": "ConnecticutHistory.org (CT Humanities)", "url": "https://connecticuthistory.org/towns-page/branford/"},
+    {"title": "New Haven Colony", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/New_Haven_Colony"}
+   ]
+  },
+  "newark-exodus": {
+   "title": "The 1667 split: Newark and the New Plantation Covenant",
+   "years": [1665, 1667],
+   "place": "Branford, Connecticut / Newark, New Jersey",
+   "text": "Many of Branford's strictest Puritans opposed joining the more lenient Connecticut Colony, and around 1666 a large group left to found Newark, New Jersey. The families who stayed signed a new founding agreement, the New Plantation Covenant, in 1667 to rebuild the town.",
+   "sources": [
+    {"title": "First settlers of Branford and signers of the 1667 New Plantation Covenant", "publisher": "Town of Branford", "url": "https://branford-ct.gov/node/1687"},
+    {"title": "History of the Colony of New Haven (Lambert, 1838)", "publisher": "LDS Genealogy (book transcription)", "url": "https://ldsgenealogy.com/CT/books/History-of-the-Colony-of-New-Haven-Before-and-After-the-Union-with-Connecticut-Containing-a-part-17.htm"}
+   ]
+  },
+  "king-philips-war": {
+   "title": "King Philip's War, 1675–1676",
+   "years": [1675, 1678],
+   "place": "New England",
+   "text": "Fighting broke out in 1675 between a Wampanoag-led alliance under Metacom (called King Philip by the English) and the New England colonies. In little more than a year, dozens of towns were attacked and thousands died on both sides. It was the deadliest war of the colonial era, it devastated Native communities across the region, and it shaped New England life for a generation.",
+   "sources": [
+    {"title": "King Philip's War", "publisher": "World History Encyclopedia", "url": "https://www.worldhistory.org/King_Philip's_War/"},
+    {"title": "King Philip's War, Legacy of", "publisher": "Encyclopedia.com", "url": "https://encyclopedia.com/defense/energy-government-and-defense-magazines/king-philips-war-legacy"}
+   ]
+  },
+  "collegiate-school": {
+   "title": "Yale begins in a Branford parlor, 1700–1701",
+   "years": [1700, 1718],
+   "place": "Branford, Connecticut",
+   "text": "Around 1700, Connecticut ministers met in the Branford house of Rev. Samuel Russel and each gave books to start a college. The colony chartered the Collegiate School in October 1701. It later settled in New Haven and was renamed Yale College in 1718. Russel's front doors are kept at Yale's Sterling Memorial Library, and Yale's Branford College is named for the town.",
+   "sources": [
+    {"title": "Historical marker: site of Rev. Samuel Russel's house", "publisher": "Historical Marker Database", "url": "https://www.hmdb.org/m.asp?m=246098"},
+    {"title": "Yale Tercentennial to salute the Town of Branford", "publisher": "Yale News", "url": "https://news.yale.edu/2001/06/18/yale-university-tercentennial-salute-town-branford-connecticut"},
+    {"title": "Yale University from Colonial Times to the Present", "publisher": "ConnecticutHistory.org", "url": "https://connecticuthistory.org/?p=43012"}
+   ]
+  },
+  "west-indies-trade": {
+   "title": "Connecticut's West Indies trade",
+   "years": [1680, 1820],
+   "place": "Long Island Sound to the Caribbean",
+   "text": "Once Connecticut's fur trade ran out in the late 1600s, its coastal towns built their economy on shipping food, livestock and lumber to the Caribbean sugar islands, bringing back sugar, molasses and rum. That trade depended on plantations worked by enslaved people. It also kept shipyards, sail makers and coopers busy along the Sound, and it made New Haven-area sea captains a familiar sight in Caribbean ports.",
+   "sources": [
+    {"title": "Connecticut and the West Indies: Sugar Spurs Trans-Atlantic Trade", "publisher": "ConnecticutHistory.org", "url": "https://connecticuthistory.org/connecticut-and-the-west-indies-trade"},
+    {"title": "New Haven's coastal and West Indies trade", "publisher": "Yale-New Haven Teachers Institute", "url": "https://teachersinstitute.yale.edu/curriculum/units/1979/3/79.03.02/3"}
+   ]
+  },
+  "seven-years-war": {
+   "title": "The French and Indian War (Seven Years' War), 1754–1763",
+   "years": [1754, 1763],
+   "place": "North America and the Caribbean",
+   "text": "Britain and France fought for control of North America and the Caribbean, and Connecticut sent soldiers north while its ships faced French privateers at sea. Martinique was France's main Caribbean stronghold for most of the war, until British forces took it in 1762, so New England vessels and sailors there could be caught between enemy waters, illegal trade and tropical disease.",
+   "sources": [
+    {"title": "Guide to the French and Indian War Papers", "publisher": "Connecticut Historical Society", "url": "https://chs.org/finding_aides/finding_aids/frinw1763.html"},
+    {"title": "War and Trade in the West Indies, 1739–1763 (Richard Pares), part 2", "publisher": "West India Committee", "url": "https://westindiacommittee.org/historyheritageculture/wp-content/uploads/2021/12/War-and-Trade-in-the-West-Indies-1739-1763_Part2.pdf"}
+   ]
+  },
+  "revolution-ct": {
+   "title": "The Revolution comes to the Connecticut coast, 1779",
+   "years": [1775, 1783],
+   "place": "New Haven County, Connecticut",
+   "text": "On July 5, 1779, a British fleet landed troops at New Haven and East Haven, right next to Branford, as the first stop of General William Tryon's raids on the Connecticut coast. They then burned much of Fairfield and Norwalk. Militia companies from across the state turned out, and the burnings strengthened support for the war throughout New England.",
+   "sources": [
+    {"title": "George Washington to Jonathan Trumbull, Sr., 7 July 1779 (with editorial notes)", "publisher": "Founders Online, National Archives", "url": "https://founders.archives.gov/documents/Washington/03-21-02-0309"},
+    {"title": "The British invasion of New Haven, July 1779 (Ezra Stiles map)", "publisher": "Yale University Library", "url": "https://web.library.yale.edu/print/165065"},
+    {"title": "Connecticut Raids", "publisher": "George Washington's Mount Vernon", "url": "https://www.mountvernon.org/research-collections/digital-encyclopedia/article/connecticut-raids"}
+   ]
+  },
+  "southington-town": {
+   "title": "Southington becomes a town, 1779",
+   "years": [1698, 1781],
+   "place": "Southington, Connecticut",
+   "text": "Farmington families had been farming the valley to the south since 1698, and in 1726 it became Farmington's 'South Society' parish. It split off as the separate town of Southington in 1779, during the Revolution. In June 1781, Rochambeau's French army camped there on its march toward Yorktown.",
+   "sources": [
+    {"title": "Town: Southington", "publisher": "ConnecticutHistory.org", "url": "https://connecticuthistory.org/towns-page/southington"},
+    {"title": "Southington historical marker", "publisher": "Historical Marker Database", "url": "https://www.hmdb.org/m.asp?m=33757"}
+   ]
+  },
+  "branford-exodus": {
+   "title": "Branford families move inland",
+   "years": [1730, 1810],
+   "place": "Connecticut, New York, Massachusetts",
+   "text": "Through the 1700s, land along the coast ran short, and many Branford-born families moved inland to newer towns in Litchfield and Hartford counties and on into New York. A Blackstone Library compilation of where Branford's early families went lists Frisbies in Sharon, Goshen, Waterbury and Wolcott, and an Ichabod Frisbie in Southington around 1785.",
+   "sources": [
+    {"title": "Exodus from Branford of its early settlers", "publisher": "James Blackstone Memorial Library, Branford", "url": "https://blackstonelibrary.org/wp-content/uploads/2026/08/Exodus-from-Branford-of-its-early-settlers-alphabetical.pdf"}
+   ]
+  },
+  "southington-industry": {
+   "title": "Southington's workshops, canal and bolt factories",
+   "years": [1790, 1900],
+   "place": "Southington, Connecticut",
+   "text": "By 1790, Southington's farms were joined by sawmills, a button factory, a brass foundry and potash works. The Farmington Canal opened in 1828 and let local makers ship goods north and south, and a railroad replaced it in 1847. From the 1840s, local inventors such as Micah Rugg made the town a national center for machine-made nuts and carriage bolts.",
+   "sources": [
+    {"title": "Southington Industry: From Nuts to Bolts", "publisher": "ConnecticutHistory.org", "url": "https://connecticuthistory.org/southington-industry-from-nuts-to-bolts/"},
+    {"title": "Southington historical marker (canal and industry)", "publisher": "Historical Marker Database", "url": "https://www.hmdb.org/m.asp?m=33757"}
+   ]
+  },
+  "yankee-migration": {
+   "title": "The Yankee migration west",
+   "years": [1815, 1860],
+   "place": "Ohio, Indiana, Illinois, Wisconsin, Iowa",
+   "text": "In the decades after 1815, New Englanders short on farmland moved by the hundreds of thousands into the Old Northwest, often with a stop or two along the way. They carried their town meetings, Congregational churches and schools with them, and many of the counties they settled, such as Boone in Illinois and Walworth in Wisconsin, supported the antislavery Free Soil Party in 1848.",
+   "sources": [
+    {"title": "The Settlement of Illinois, 1830–1850 (William V. Pooley, 1908)", "publisher": "Internet Archive", "url": "https://archive.org/download/settlementofilli00poo/settlementofilli00poo.pdf"},
+    {"title": "The Yankee and the Teuton in Wisconsin (Joseph Schafer, Wisconsin Magazine of History, 1922)", "publisher": "Project Gutenberg", "url": "https://www.gutenberg.org/files/56012/56012-h/56012-h.htm"}
+   ]
+  },
+  "boone-county": {
+   "title": "Settling Boone County, Illinois",
+   "years": [1835, 1870],
+   "place": "Boone County, Illinois",
+   "text": "After the 1832 Black Hawk War pushed Native nations out of northern Illinois, settlers arrived in what became Boone County in 1835, nearly all of them from New York and New England. The county was organized in 1836–37, with Belvidere as its seat, on rolling prairie that the newcomers broke for farms.",
+   "sources": [
+    {"title": "A Very Brief History of Boone County, Illinois", "publisher": "ILGenWeb", "url": "https://boone.illinoisgenweb.org/history.html"},
+    {"title": "About Boone County", "publisher": "Boone County, Illinois", "url": "https://www.boonecountyil.gov/visitors/about_boone_county.php"},
+    {"title": "McHenry County (Black Hawk War and settlement)", "publisher": "Encyclopedia of Chicago", "url": "https://encyclopedia.chicagohistory.org/pages/800.html"}
+   ]
+  },
+  "mchenry-walworth": {
+   "title": "The Illinois–Wisconsin line: McHenry and Walworth counties",
+   "years": [1836, 1915],
+   "place": "Hebron, Illinois / Sharon, Wisconsin",
+   "text": "Hebron in McHenry County, Illinois, and the Sharon and Walworth area of Walworth County, Wisconsin, sit a few miles apart on either side of the state line. Both were settled in the late 1830s, mainly by New Yorkers and New Englanders. Bad roads isolated these farm communities from markets for years, and dairying later became the region's mainstay.",
+   "sources": [
+    {"title": "McHenry County", "publisher": "Encyclopedia of Chicago (Newberry Library)", "url": "https://encyclopedia.chicagohistory.org/pages/800.html"},
+    {"title": "Walworth County, Wisconsin", "publisher": "Papers of Abraham Lincoln", "url": "https://papersofabrahamlincoln.org/places/x4015616"},
+    {"title": "Walworth County", "publisher": "Encyclopedia of Milwaukee (UWM)", "url": "https://emke.uwm.edu/entry/walworth-county/"}
+   ]
+  },
+  "iowa-frontier": {
+   "title": "Eastern Iowa in the 1850s",
+   "years": [1838, 1870],
+   "place": "Louisa and Muscatine counties, Iowa",
+   "text": "Iowa had become a state only in 1846, and its Mississippi River counties filled quickly with farmers during the 1850s. Grandview, in Louisa County, had been laid out in 1841, and Muscatine was the nearby river town where local men would enlist when the Civil War came.",
+   "sources": [
+    {"title": "History of Louisa County (W. L. Toole, Annals of Iowa, 1870)", "publisher": "University of Iowa Libraries", "url": "https://pubs.lib.uiowa.edu/annals-of-iowa/article/8352/galley/117042/view"},
+    {"title": "Grandview Township, Louisa County (citing Springer, History of Louisa County, 1912)", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Grandview_Township,_Louisa_County,_Iowa"}
+   ]
+  },
+  "civil-war-35th-iowa": {
+   "title": "The 35th Iowa Infantry, 1862–1865",
+   "years": [1862, 1865],
+   "place": "Mississippi Valley, Louisiana, Tennessee, Alabama",
+   "text": "Raised mostly in Muscatine and Cedar counties, the 35th Iowa mustered in on September 18, 1862. It served in the Vicksburg campaign, the Red River campaign in Louisiana, the Battle of Nashville in December 1864, and the siege of Spanish Fort near Mobile in 1865, before mustering out on August 10, 1865. About 1,068 men served in it, and 237 died, most of them from disease.",
+   "sources": [
+    {"title": "The Thirty-fifth Iowa Infantry (History of Iowa, ch. XXVI)", "publisher": "IAGenWeb", "url": "https://www.iagenweb.org/history/hoi2/XXVI.htm"},
+    {"title": "Iowa at Nashville and Mobile (The Palimpsest)", "publisher": "University of Iowa Libraries", "url": "https://pubs.lib.uiowa.edu/palimpsest/article/24292/galley/132661/view"},
+    {"title": "35th Iowa Infantry Regiment reading list", "publisher": "U.S. Army Heritage and Education Center", "url": "https://armyheritage.org/wp-content/uploads/ref-bibs/civil-war-union-units/Iowa/Iowa Infantry/35th%20Iowa%20Infantry%20Reigment.pdf"}
+   ]
+  },
+  "red-cloud-founding": {
+   "title": "Homesteading the Republican Valley: Red Cloud, 1871",
+   "years": [1870, 1890],
+   "place": "Red Cloud, Webster County, Nebraska",
+   "text": "Webster County opened to homesteaders in 1870, after the Pawnee gave up their lands south of the Platte River. Silas Garber's party filed claims that July, and Red Cloud, named for the Oglala Lakota leader, was founded in early 1871. Garber went on to become governor. The Burlington railroad reached the town in 1878, turning it into a busy shipping point, and in 1883 nine-year-old Willa Cather moved there. Her novels later made the town famous.",
+   "sources": [
+    {"title": "1871 Red Cloud 1971 historical marker", "publisher": "Historical Marker Project / Nebraska State Historical Society", "url": "https://www.historicalmarkerproject.com/markers/HM1H8S_1871-red-cloud-1971_Red-Cloud-NE.html"},
+    {"title": "The Red Cloud Chief (1873–1923), about this newspaper", "publisher": "Library of Congress, Chronicling America", "url": "https://www.loc.gov/item/sn84022835/"},
+    {"title": "Red Cloud station (Burlington depot, 1878)", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Red_Cloud_station"},
+    {"title": "Willa Cather", "publisher": "National Park Service, Homestead National Historical Park", "url": "https://www.nps.gov/home/learn/historyculture/willa-cather.htm"}
+   ]
+  },
+  "red-cloud-mills": {
+   "title": "Flour mills on the Republican River and Elm Creek",
+   "years": [1872, 1948],
+   "place": "Red Cloud and Amboy, Nebraska",
+   "text": "Wheat farms needed mills, and in the early 1870s the Potter brothers dammed the Republican River and built the first grist mill west of Beatrice. An 1878 Nebraska State Journal piece described the 'Potter & Frisby' Red Cloud Mills: three stories tall, water-powered, and running day and night most of the year. By 1886, the Red Cloud and Amboy mills together were reported to grind more wheat than any mills west of Omaha. The concrete Amboy mill on Elm Creek still standing today was built in 1915 to replace an 1876 mill that burned.",
+   "sources": [
+    {"title": "The Potter Family (incl. 1878 Nebraska State Journal on the Red Cloud Mills)", "publisher": "Willa Cather Foundation", "url": "https://www.willacather.org/potter-family"},
+    {"title": "Red Cloud Roller Mills (citing the 1886 Red Cloud Chief)", "publisher": "Walk Red Cloud (Red Cloud Heritage Tourism)", "url": "http://walkredcloud.com/?p=477"},
+    {"title": "Amboy Flour Mill, Webster County, Nebraska", "publisher": "MillPictures.com", "url": "https://millpictures.com/mills.php?millid=601"}
+   ]
+  },
+  "nebraska-1890s": {
+   "title": "Drought and depression in 1890s Nebraska",
+   "years": [1890, 1897],
+   "place": "Nebraska",
+   "text": "Plentiful rain had brought bumper crops through the 1880s, but in the 1890s drought and hot winds destroyed Nebraska crops again and again, and the Panic of 1893 made things worse. Banks failed, farms were foreclosed, and new settlement nearly stopped. Families who stayed on the land through those years remembered them as the hardest test of the homestead era.",
+   "sources": [
+    {"title": "Drought and Depression in 1890s Nebraska", "publisher": "History Nebraska (Nebraska State Historical Society)", "url": "https://history.nebraska.gov/publications/drought-and-depression-1890s-nebraska"},
+    {"title": "The Not-So-Gay Nineties", "publisher": "History Nebraska", "url": "https://history.nebraska.gov/publications/not-so-gay-nineties"}
+   ]
+  },
+  "omaha-packing": {
+   "title": "Omaha, the packing-house city",
+   "years": [1884, 1920],
+   "place": "Omaha, Nebraska",
+   "text": "When Pauline Clarkson was born in 1906, Omaha's Union Stockyards and the meatpacking plants of South Omaha, nicknamed 'the Magic City', made it one of the country's largest livestock markets. That same year, outrage over packing-house conditions led Congress to pass the Meat Inspection Act and the Pure Food and Drugs Act. During World War I, packing jobs drew many new workers to the city, including Black families from the South.",
+   "sources": [
+    {"title": "Stockyards & Packing Houses", "publisher": "NebraskaStudies.org (Nebraska Educational Telecommunications / History Nebraska)", "url": "https://nebraskastudies.org/1900-1924/reforming-beef/stockyards-packing-houses/"},
+    {"title": "Omaha Began Early to Develop Its Role as Packing Center", "publisher": "Historic Omaha (Omaha World-Herald history)", "url": "https://historicomaha.com/ofcchap6.htm"}
+   ]
+  },
+  "dust-bowl": {
+   "title": "The Dust Bowl and the Great Depression in Nebraska",
+   "years": [1930, 1940],
+   "place": "Nebraska",
+   "text": "In the 1930s, Nebraska had one of the worst droughts in its history, along with dust storms, record heat and grasshopper swarms, all on top of the national Depression. Renters lost their farms and many families left. Nebraska's population fell between 1930 and 1940 as the hard conditions pushed people out.",
+   "sources": [
+    {"title": "Dust and Snow", "publisher": "History Nebraska", "url": "https://history.nebraska.gov/publications/dust-and-snow"},
+    {"title": "Depression Living", "publisher": "History Nebraska", "url": "https://history.nebraska.gov/publications_section/depression-living/"},
+    {"title": "Marker Monday: Deep Well Irrigation (1930s population decline)", "publisher": "History Nebraska", "url": "https://history.nebraska.gov/blog/marker-monday-deep-well-irrigation"}
+   ]
+  },
+  "flood-1935": {
+   "title": "The Republican River flood of 1935",
+   "years": [1935, 1935],
+   "place": "Republican River valley, Nebraska and Kansas",
+   "text": "In the middle of the Dust Bowl, cloudburst rains over eastern Colorado and southwestern Nebraska on May 30–31, 1935, sent a wall of water down the Republican River. It became the deadliest flood in Nebraska's history, killing about 100 people in the valley, and the river spread from one to four miles wide. Track east of Red Cloud washed out, and the Red Cross ran relief and vaccination clinics through that summer. The disaster led to New Deal flood-control dams.",
+   "sources": [
+    {"title": "'Gentle River Goes Mad': The Republican River Flood of 1935", "publisher": "History Nebraska", "url": "https://history.nebraska.gov/gentle-river-goes-mad-the-republican-river-flood-of-1935/"},
+    {"title": "Republican River Flood of 1935", "publisher": "National Weather Service, Goodland", "url": "https://www.weather.gov/gld/1935flood"},
+    {"title": "Republican River Flood of 1935: aftermath", "publisher": "National Weather Service, Goodland", "url": "https://www.weather.gov/gld/1935flood-aftermath"}
+   ]
+  },
+  "stanford-ky": {
+   "title": "Stanford and Lincoln County, Kentucky",
+   "years": [1775, 1990],
+   "place": "Stanford, Kentucky",
+   "text": "Stanford is one of Kentucky's oldest towns. It began as Benjamin Logan's frontier fort, St. Asaph, in 1775, and became the seat of Lincoln County, one of the three original counties of Kentucky. Its courthouse holds records back to 1781, the oldest in the state. By the mid-1900s it was a small county-seat town serving the farms around it.",
+   "sources": [
+    {"title": "Lincoln County historical marker #860", "publisher": "Kentucky Historical Society", "url": "https://history.ky.gov/markers/lincoln-county"},
+    {"title": "History of Stanford", "publisher": "City of Stanford", "url": "https://stanford.ky.gov/About%20Us/Pages/default.aspx"}
+   ]
+  },
+  "ky-rural-medicine": {
+   "title": "Rural medicine in mid-century Kentucky",
+   "years": [1930, 1970],
+   "place": "Kentucky",
+   "text": "From the 1930s to the 1970s, doctors increasingly concentrated in cities. One study found that the share of Kentucky counties short of physicians rose from about 4% in 1930 to about 20% by 1970. The University of Kentucky tracked the decline of the small-town doctor in a 1958 report. A general practitioner in a county seat often handled everything from house calls and childbirth to surgery.",
+   "sources": [
+    {"title": "Physician shortage in Kentucky, 1930–1980 (Johnson & Cooper, Am J Public Health, 1982)", "publisher": "PubMed Central, National Library of Medicine", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1649802"},
+    {"title": "Trends in the Number and Distribution of Medical Doctors in Kentucky (1958)", "publisher": "ExploreUK, University of Kentucky Libraries", "url": "https://exploreuk.uky.edu/catalog/xt7ftt4fpj8z/text"},
+    {"title": "Rural Health and Medical Care (Mott & Roemer, 1948), excerpt", "publisher": "University of Pennsylvania", "url": "https://ccat.sas.upenn.edu/goldenage/exp/ex_p3_2.htm"}
+   ]
+  }
+ },
+ "eras": [
+  {"label": "New Haven Colony", "start": 1638, "end": 1664, "topic": "branford-founding"},
+  {"label": "King Philip's War", "start": 1675, "end": 1676, "topic": "king-philips-war"},
+  {"label": "Collegiate School (Yale) founded", "start": 1701, "end": 1701, "topic": "collegiate-school"},
+  {"label": "French & Indian War", "start": 1754, "end": 1763, "topic": "seven-years-war"},
+  {"label": "American Revolution", "start": 1775, "end": 1783, "topic": "revolution-ct"},
+  {"label": "Farmington Canal", "start": 1828, "end": 1847, "topic": "southington-industry"},
+  {"label": "Yankee migration west", "start": 1830, "end": 1855, "topic": "yankee-migration"},
+  {"label": "Civil War", "start": 1861, "end": 1865, "topic": "civil-war-35th-iowa"},
+  {"label": "Red Cloud founded", "start": 1871, "end": 1871, "topic": "red-cloud-founding"},
+  {"label": "1890s drought & panic", "start": 1890, "end": 1897, "topic": "nebraska-1890s"},
+  {"label": "Dust Bowl & Depression", "start": 1930, "end": 1940, "topic": "dust-bowl"},
+  {"label": "Republican River flood", "start": 1935, "end": 1935, "topic": "flood-1935"}
+ ],
+ "people": {
+  "I282643416297": {
+   "summary": "Edward Frisbie, often written Frisbye, is the family's earliest known American ancestor. He was among the families who founded Branford in 1644, and he stayed through the town's upheavals: its absorption into Connecticut and the 1667 departure of many neighbors to found Newark. He spent the rest of his life in Branford and died there in 1690.",
+   "documented": [
+    {"title": "One of Branford's 1644 founders, and a signer in 1667", "text": "The Town of Branford's list of founding families marks Edward Frisbie both as a first settler of 1644 and as a signer of the 1667 New Plantation Covenant.", "sources": [{"title": "First settlers of Branford", "publisher": "Town of Branford", "url": "https://branford-ct.gov/node/1687"}]},
+    {"title": "Death recorded in New Haven probate, 1690", "text": "Donald Lines Jacobus's Families of Ancient New Haven dates Edward's death to 10 May 1690 from New Haven probate records. The 1926 Frisbee-Frisbie Genealogy calls him 'the settler' and gives his birth as about 1620, with his parents unknown.", "sources": [{"title": "Person: Edward Frisbie (citing Jacobus, Families of Ancient New Haven, 3:626, and the 1926 Frisbee-Frisbie Genealogy)", "publisher": "WeRelate", "url": "https://www.werelate.org/wiki/Person:Edward_Frisbie_%281%29"}]},
+    {"title": "The family name on Branford's landscape", "text": "Two Frisbie houses in Branford, dating from about 1750 and 1790, are on the National Register of Historic Places. Their nominations describe Edward as one of the original grantees of the land that became Branford, and the later house was built by a descendant who shared his name.", "sources": [{"title": "Edward Frisbie Homestead", "publisher": "Wikipedia (NRHP)", "url": "https://en.wikipedia.org/wiki/Edward_Frisbie_Homestead"}, {"title": "Edward Frisbie House (Branford)", "publisher": "Wikipedia (NRHP)", "url": "https://www.wikipedia.com/wiki/Edward_Frisbie_House_(Branford,_Connecticut)"}]},
+    {"title": "Research note: birthplace", "text": "The tree gives his birthplace as Branford in 1620, but Branford was not settled until 1644. The genealogies above estimate his birth year and do not name a birthplace, which was most likely in England. That detail is worth correcting on Ancestry.", "sources": []}
+   ],
+   "topics": ["branford-founding", "newark-exodus", "king-philips-war"]
+  },
+  "I282643411453": {
+   "summary": "Ebenezer Frisbie was born in 1673, a second-generation Branford colonist. He was a small child when King Philip's War swept across New England, and he grew up as the town rebuilt from the split of 1667. In 1700–1701, when he was in his late twenties, ministers met in a Branford parlor to found the school that became Yale. He died young, in 1713, and was buried in Branford.",
+   "documented": [],
+   "topics": ["king-philips-war", "collegiate-school", "west-indies-trade"]
+  },
+  "I282643411887": {
+   "summary": "Mary 'Mercy' Harrington was born in Boston in 1673, so she was a toddler when King Philip's War brought refugees and fear to the Massachusetts capital. She married into Branford, outlived her husband Ebenezer by almost twenty years, and died in New Haven in 1732.",
+   "documented": [],
+   "topics": ["king-philips-war", "collegiate-school"]
+  },
+  "I282620961534": {
+   "summary": "Benjamin Bartholomew spent his whole long life, 1677 to 1748, in Branford. He was a young man when the Collegiate School was founded in the town, and his daughter Rachel's marriage joined the Bartholomew and Frisbie families.",
+   "documented": [],
+   "topics": ["collegiate-school", "west-indies-trade"]
+  },
+  "I282643410877": {
+   "summary": "Samuel Frisbie was born in Branford in 1701, the year the Collegiate School was chartered, and lived there until 1754. That was the year the French and Indian War began, the war that would take his son's life.",
+   "documented": [],
+   "topics": ["collegiate-school", "west-indies-trade", "seven-years-war"]
+  },
+  "I282545633304": {
+   "summary": "Captain Samuel Frisbie died far from Branford, at Martinique in the French West Indies, in April 1760. That was in the middle of the Seven Years' War, while the island was still France's main Caribbean stronghold. His title and his death in the Caribbean fit the pattern of Branford's seafaring West Indies traders, though how he came to be there isn't yet documented. His son Ichabod was born that August, four months after he died.",
+   "documented": [
+    {"title": "Died at 'Martinico', 1760", "text": "Family genealogies record his death at Martinico (Martinique) in April 1760. The tree's dates give his son Ichabod's birth as 1 August 1760, after his father had died.", "sources": [{"title": "Frisbie genealogy index (Samuel Frisbie Jr., 1723–1760)", "publisher": "WikiTree", "url": "https://www.wikitree.com/genealogy/FRISBIE"}]},
+    {"title": "Research lead", "text": "To learn why he was at Martinique, check the Connecticut Historical Society's French and Indian War papers and New Haven customs and probate records.", "sources": [{"title": "Guide to the French and Indian War Papers", "publisher": "Connecticut Historical Society", "url": "https://chs.org/finding_aides/finding_aids/frinw1763.html"}]}
+   ],
+   "topics": ["west-indies-trade", "seven-years-war"]
+  },
+  "I282620961239": {
+   "summary": "Rachel Bartholomew Frisbie was widowed at 36, while pregnant, when her husband died at Martinique in 1760, and she raised their son Ichabod in Branford. She lived through the whole Revolution there. In July 1779, British troops landed just down the shore at East Haven and New Haven, the same year Ichabod served in the militia. She died in Branford in 1795.",
+   "documented": [],
+   "topics": ["seven-years-war", "revolution-ct", "branford-exodus"]
+  },
+  "I282545168248": {
+   "summary": "Ichabod Culpepper Frisbie was born in Branford in 1760, after his father's death in the West Indies. He served in the militia during the Revolution and was one of many Branford-born men who moved inland after the war. He settled in the new town of Southington, married Thankful Moss of Farmington, and lived there until 1845, long enough to see the canal and the first factories reach town.",
+   "documented": [
+    {"title": "Revolutionary War militia, 1779, and federal pension", "text": "Lineage records of the Daughters of the American Revolution state that he served in the 15th Regiment of Connecticut militia in 1779 and was placed on the pension roll in 1832 for service as a private.", "sources": [{"title": "DAR Lineage Books, vols. 45 and 76 (transcribed entries for Ichabod Culpepper Frisbie)", "publisher": "Genealogy.com forum transcription", "url": "https://www.genealogy.com/forum/surnames/topics/adkins/5444/"}]},
+    {"title": "Named on Southington's veterans memorial", "text": "Southington's memorial tablet to its Revolutionary War soldiers lists 'Ichabod C. Frisbie.'", "sources": [{"title": "Southington Veterans Memorial", "publisher": "Historical Marker Database", "url": "https://www.hmdb.org/m.asp?m=33755"}]},
+    {"title": "From Branford to Southington, about 1785", "text": "The Blackstone Library's study of where Branford's early settlers went lists an Ichabod Frisbie in Southington around 1785.", "sources": [{"title": "Exodus from Branford of its early settlers", "publisher": "James Blackstone Memorial Library", "url": "https://blackstonelibrary.org/wp-content/uploads/2026/08/Exodus-from-Branford-of-its-early-settlers-alphabetical.pdf"}]}
+   ],
+   "topics": ["revolution-ct", "southington-town", "branford-exodus", "southington-industry"]
+  },
+  "I282545168329": {
+   "summary": "Thankful Moss was born in Farmington in 1759, while Southington was still Farmington's 'South Society' parish. She saw it become its own town in 1779, during the Revolution, and saw Rochambeau's French army camp nearby in 1781. She raised her family in Southington and died there in 1816.",
+   "documented": [],
+   "topics": ["southington-town", "revolution-ct"]
+  },
+  "I282545167839": {
+   "summary": "Samuel Frisbie was born in Southington in 1800 and lived through its change from farm town to factory town. The Farmington Canal opened when he was in his twenties, and bolt shops sprang up in the 1840s. In 1853 his son Isaac left for the Iowa frontier, part of the great Yankee migration west. Samuel died in Connecticut in 1862, as that son was going to war.",
+   "documented": [],
+   "topics": ["southington-industry", "yankee-migration"]
+  },
+  "I282545169635": {
+   "summary": "James Alexander McCollum's life traces the Yankee migration in one family. He was born in Acworth, New Hampshire, in 1803, was in Vermillion County, Indiana, when his daughter Lucetta was born in 1835, and ended his life in Boone County, Illinois, which New Englanders had settled starting in 1835. He died there in 1868.",
+   "documented": [],
+   "topics": ["yankee-migration", "boone-county"]
+  },
+  "I282545169487": {
+   "summary": "Lucetta Jane McCollum was born in Indiana in 1835, during her family's move west. She grew up on the northern Illinois prairie and married John Gregg Wilson, and their daughter Luella was born in Walworth County, Wisconsin, in 1877. She died in Sharon, Wisconsin, in 1905.",
+   "documented": [],
+   "topics": ["yankee-migration", "boone-county", "mchenry-walworth"]
+  },
+  "I282545169452": {
+   "summary": "John Gregg Wilson was born in New York in 1824, part of the wave of New Yorkers who settled the Illinois–Wisconsin borderland. He lived to 90 and died in Hebron, Illinois, in 1915, having seen that frontier turn into settled dairy country.",
+   "documented": [],
+   "topics": ["yankee-migration", "mchenry-walworth"]
+  },
+  "I282545168846": {
+   "summary": "Isaiah S. Beal was born in Union County, Ohio, in 1829. His family's path ran west through Iowa, where his daughter Mary Florence was born in Monroe County in 1871, and on to Red Cloud, Nebraska, where his wife died. He lived to 91 and died in 1921, having seen nearly the whole homestead era on the Plains.",
+   "documented": [],
+   "topics": ["yankee-migration", "red-cloud-founding", "nebraska-1890s"]
+  },
+  "I282545168865": {
+   "summary": "Elizabeth Irwin Beal was born in Pennsylvania in 1840 and followed the family's move west through Iowa to Red Cloud. She died there in 1930, at the start of the Dust Bowl decade.",
+   "documented": [],
+   "topics": ["red-cloud-founding", "nebraska-1890s", "dust-bowl"]
+  },
+  "I282545129001": {
+   "summary": "Isaac Ichabod Frisbie is the best-documented person in the tree. He was born in Southington, Connecticut, in 1835, went west to Grandview, Iowa, in 1853, and in 1862 enlisted in the 35th Iowa Infantry, serving as the regiment's hospital steward. His wartime letters to his wife Hannah survive. After the war he came to the new town of Red Cloud, Nebraska, around 1872, where he went into business milling the homesteaders' wheat. The family flour mill at Amboy ran into the 1940s. He died at his Amboy home in 1918, aged 82.",
+   "documented": [
+    {"title": "His Civil War letters and journal are at Emory University", "text": "Emory's Rose Library holds the Ichabod Frisbie papers, 1862–1865: his letters to his first wife Hannah, an 1862 journal, an 1865 diary, and three essays. They describe camp life, what he read, his views on raising children and on religion, and his work as hospital steward at Camp Strong in Iowa and Camp Defiance in Cairo, Illinois, along with his travels through Mississippi, Tennessee, Louisiana and Alabama.", "sources": [{"title": "Ichabod Frisbie papers, 1862–1865", "publisher": "Stuart A. Rose Library, Emory University", "url": "https://search.libraries.emory.edu/catalog/990027679570302486"}]},
+    {"title": "Enlistment and hospital steward, 35th Iowa", "text": "Emory's biographical note says he moved from Southington to Grandview, Iowa, in 1853 and married Hannah Patmor in 1861. He enlisted in Company F, 35th Iowa Infantry, at Muscatine on 25 August 1862 and was appointed the regiment's hospital steward on 15 April 1863.", "sources": [{"title": "Ichabod Frisbie papers: biographical note", "publisher": "Emory University Libraries", "url": "https://search.libraries.emory.edu/catalog/990027679570302486"}]},
+    {"title": "'Potter & Frisby', the Red Cloud Mills, 1878", "text": "The Willa Cather Foundation's history of the Potter family records that Ichabod Frisbie was a partner in the Potters' grist mill on the Republican River before buying into the Amboy mill. An 1878 Nebraska State Journal article describes 'Potter & Frisby' running a three-story water mill that also packed and shipped pork, and says the partners had then been in Red Cloud for six years.", "sources": [{"title": "The Potter Family", "publisher": "Willa Cather Foundation", "url": "https://www.willacather.org/potter-family"}]},
+    {"title": "Obituary: 'Death Calls Old Citizen', 1918", "text": "The Red Cloud Chief of 29 August 1918 reported his death in his eighty-third year and his funeral at the Amboy home, with burial in Red Cloud cemetery. It names surviving sons including Sylvester of Amboy, as well as daughters and stepsons. The scanned text is hard to read, so it's worth viewing the page image directly.", "sources": [{"title": "The Red Cloud Chief, 29 Aug. 1918, p. 1", "publisher": "Nebraska Newspapers, University of Nebraska–Lincoln Libraries (National Digital Newspaper Program)", "url": "https://nebnewspapers.unl.edu/lccn/sn84022835/1918-08-29/ed-1/seq-1/"}]},
+    {"title": "The family flour mill at Amboy, 1890s–1948", "text": "Editors of Willa Cather's letters note that the Frisbie family ran a flour mill at Amboy, a few miles from Red Cloud, from the 1890s until 1948. Cather wrote to a Frisbie granddaughter that photos of the mill made her homesick. The Connecticut State Library's Frisbie collection includes Amboy Milling flour bags.", "sources": [{"title": "Willa Cather to Josephine Frisbie, 27 Sept. 1940", "publisher": "Willa Cather Archive, University of Nebraska–Lincoln", "url": "https://cather.unl.edu/writings/letters/let1492"}, {"title": "Frisbie-Frisbee Family Association of America Collection, RG 074", "publisher": "Connecticut State Library", "url": "https://ctstatelibrary.org/wp-content/uploads/2015/06/RG_074Frisbie.pdf"}]}
+   ],
+   "topics": ["southington-industry", "iowa-frontier", "civil-war-35th-iowa", "red-cloud-founding", "red-cloud-mills", "nebraska-1890s"]
+  },
+  "I282545128922": {
+   "summary": "Hannah Patmore was born in Ohio in 1837 and married Isaac Frisbie in Iowa in 1861. For three years, his letters from the front were addressed to her. Afterward she went west with him to the new town of Red Cloud, where she died in 1884, just as the railroad and the Cathers were arriving.",
+   "documented": [
+    {"title": "The letters were written to her", "text": "The Civil War letters at Emory University are addressed to Hannah. Through them we can see what Isaac chose to share with her about camp, hospital work, religion and raising their children.", "sources": [{"title": "Ichabod Frisbie papers, 1862–1865", "publisher": "Emory University Libraries", "url": "https://search.libraries.emory.edu/catalog/990027679570302486"}]}
+   ],
+   "topics": ["iowa-frontier", "civil-war-35th-iowa", "red-cloud-founding"]
+  },
+  "I282545128468": {
+   "summary": "Sylvester William Frisbie was born in Grandview, Iowa, in 1873, around the time his father was helping start Red Cloud's first mills. He grew up in the Red Cloud area while his father ran mills there, and was living at Amboy, where the family mill stood, when his father died in 1918. He and Mary Florence were still in Webster County (Pleasant Hill) in 1930, at the start of the Dust Bowl years. He died in Louisville, Kentucky, in 1944, and was brought home to be buried in Red Cloud.",
+   "documented": [
+    {"title": "'Sylvester, of Amboy', 1918", "text": "His father's 1918 obituary lists him among the surviving sons as living at Amboy, the village where the family flour mill was.", "sources": [{"title": "The Red Cloud Chief, 29 Aug. 1918", "publisher": "Nebraska Newspapers, UNL", "url": "https://nebnewspapers.unl.edu/lccn/sn84022835/1918-08-29/ed-1/seq-1/"}]}
+   ],
+   "topics": ["red-cloud-founding", "red-cloud-mills", "nebraska-1890s", "dust-bowl", "flood-1935"]
+  },
+  "I282545128266": {
+   "summary": "Mary Florence 'Maime' Beal was born in Iowa in 1871 and grew up in the Red Cloud area. She married Sylvester Frisbie there in 1903 and raised their children through the drought, the Depression, and the 1935 flood on the Republican River. She lived to 94 and died in Lincoln County, Kentucky, where her son Howard practiced medicine, and was buried back in Red Cloud.",
+   "documented": [],
+   "topics": ["red-cloud-founding", "nebraska-1890s", "dust-bowl", "flood-1935"]
+  },
+  "I282545133457": {
+   "summary": "Luella 'Lula' Wilson was born in 1877 in Walworth County, Wisconsin, to a family of Yankee migrants. Her daughter Pauline was born in Omaha in 1906, when the city's meatpacking boom was at its height. Lula died in Stanford, Kentucky, in 1957, where Pauline and her family lived.",
+   "documented": [],
+   "topics": ["mchenry-walworth", "omaha-packing"]
+  },
+  "I282545117099": {
+   "summary": "Pauline Clarkson was born in Omaha in 1906, the year the Meat Inspection Act was passed in response to conditions in packing houses like Omaha's. She married Howard Frisbie in 1932, in the depths of the Depression, and spent the rest of her life in Stanford, Kentucky, as a doctor's wife who raised five children. She died in nearby Danville in 1987.",
+   "documented": [],
+   "topics": ["omaha-packing", "dust-bowl", "stanford-ky", "ky-rural-medicine"]
+  },
+  "I282545123542": {
+   "summary": "Howard I. Frisbie was born in Red Cloud in 1905, the grandson of the Civil War hospital steward and mill owner, and grew up in Webster County. He became a physician and surgeon, married Pauline Clarkson in 1932, and set up practice in Stanford, Kentucky. He was a small-town doctor at a time when rural Kentucky was losing its doctors. He died in Stanford in 1969.",
+   "documented": [
+    {"title": "Physician and surgeon, 1950 census", "text": "The 1950 census, cited in the tree, lists him as head of household in Stanford, Kentucky, with the occupation 'Physician Surgeon'.", "sources": [{"title": "Seventeenth Census of the United States, 1950 (Stanford, Lincoln Co., Ky.)", "publisher": "National Archives, via the Ancestry tree", "url": "https://1950census.archives.gov/"}]},
+    {"title": "Family stories", "text": "Ancestry lists a 'Life Image' story for Howard and a story written by James Frisbie about one of Howard's patients. Add those files to the site (see the README) and they'll appear under Stories & photos.", "sources": []}
+   ],
+   "topics": ["red-cloud-mills", "dust-bowl", "stanford-ky", "ky-rural-medicine"]
+  },
+  "I282545130115": {
+   "summary": "Patricia G. Frisbee was born in Nebraska around 1914, and the 1930 census found her in her parents' household at Pleasant Hill, in Webster County. She was a teenager when drought, dust storms and the 1935 flood hit the Republican River valley.",
+   "documented": [],
+   "topics": ["dust-bowl", "flood-1935"]
+  },
+  "I282545133195": {
+   "summary": "Mary Lou Frisbie was born in Lincoln County, Kentucky, in 1937, and grew up in Stanford as the daughter of the town doctor. She died young, in 1961, and is buried in Stanford.",
+   "documented": [],
+   "topics": ["stanford-ky"]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "_about": "Your photos and stories. Put files in the media/ folder, then list them here under the person's ID (shown at the bottom of each person's panel on the site). type is 'photo', 'document' or 'story'. A story can be a file, or text written right here. Living people's entries are never published.",
+ "people": {
+  "I282545123542": [
+   {"type": "story", "title": "About this space", "text": "Howard's photos and the stories on Ancestry ('Life Image Howard I Frisbie' and James Frisbie's story about one of Howard's patients) go here. Download them from Ancestry's Media Gallery, put them in media/howard/, and replace this entry with lines like the ones below.\n\n{\"type\": \"photo\", \"title\": \"Howard I Frisbie\", \"file\": \"media/howard/portrait.jpg\", \"caption\": \"\"}\n{\"type\": \"document\", \"title\": \"Story by James Frisbie\", \"file\": \"media/howard/ss-dewey-3.pdf\"}"}
+  ]
+ }
+}
