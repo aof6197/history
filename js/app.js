@@ -205,6 +205,7 @@
         <span class="kind">${esc(it.type)}${it.duration ? " · " + mins(it.duration) : ""}${it.date ? " · " + esc(it.date) : ""}</span><h4>${esc(it.title)}</h4>
         ${it.type === "audio" && it.file ? `<audio controls preload="none" src="${esc(safeUrl(it.file))}"></audio>` : ""}
         ${it.caption ? `<p>${esc(it.caption)}</p>` : it.text ? `<p>${esc(short(it.text, 180))}</p>` : ""}
+        ${it.type === "audio" && it.credit ? `<p class="credit">${esc(it.credit)}</p>` : ""}
         ${it.pid && P[it.pid] ? `<div class="who">About: <button class="plink" data-id="${esc(it.pid)}" data-open="stories">${esc(P[it.pid].name)}</button></div>` : ""}
         ${it.file && !["photo", "audio"].includes(it.type) ? `<a href="${esc(safeUrl(it.file))}" target="_blank" rel="noopener">Open ${esc(it.file.split(".").pop().toUpperCase())}</a>` : ""}
       </div>`).join("")}</div>`);
@@ -317,7 +318,7 @@
     const audio = stories.filter(s => s.type === "audio" && s.file);
     const other = stories.filter(s => !(s.type === "photo" && s.file) && !(s.type === "audio" && s.file));
     return (photos.length ? `<div class="gallery">${photos.map(s => `<figure><img src="${esc(safeUrl(s.file))}" alt="${esc(s.title || s.caption || p.name)}" loading="lazy"><figcaption>${esc(s.caption || s.title || "")}</figcaption></figure>`).join("")}</div>` : "") +
-      (audio.length ? `<h3>Recordings</h3>` + audio.map(s => `<div class="card"><h4>${esc(s.title)}</h4><div class="yrs">${s.date ? esc(s.date) : ""}${s.duration ? " · " + mins(s.duration) : ""}</div>${s.caption ? `<p>${esc(s.caption)}</p>` : ""}<audio controls preload="none" src="${esc(safeUrl(s.file))}"></audio>${s.alsoAbout && P[s.alsoAbout] ? `<p class="credit">Mainly about <button class="plink" data-id="${esc(s.alsoAbout)}">${esc(P[s.alsoAbout].name)}</button></p>` : ""}</div>`).join("") + (other.length ? "<h3>Writings & documents</h3>" : "") : "") +
+      (audio.length ? `<h3>Recordings</h3>` + audio.map(s => `<div class="card"><h4>${esc(s.title)}</h4><div class="yrs">${s.date ? esc(s.date) : ""}${s.duration ? " · " + mins(s.duration) : ""}</div>${s.caption ? `<p>${esc(s.caption)}</p>` : ""}<audio controls preload="none" src="${esc(safeUrl(s.file))}"></audio>${s.credit ? `<p class="credit">${esc(s.credit)}</p>` : ""}${s.alsoAbout && P[s.alsoAbout] ? `<p class="credit">Mainly about <button class="plink" data-id="${esc(s.alsoAbout)}">${esc(P[s.alsoAbout].name)}</button></p>` : ""}</div>`).join("") + (other.length ? "<h3>Writings & documents</h3>" : "") : "") +
       other.map(s => `<div class="card"><h4>${esc(s.title || "Story")}</h4>
         ${s.caption ? `<p>${esc(s.caption)}</p>` : ""}
         ${s.text ? (s.text.length > 700 ? (() => { const cut = s.text.lastIndexOf(" ", 600); return `<div class="story-text">${esc(s.text.slice(0, cut))}</div><details class="story"><summary>Continue reading</summary><div class="story-text">${esc(s.text.slice(cut))}</div></details>`; })() : `<div class="story-text">${esc(s.text)}</div>`) : ""}
